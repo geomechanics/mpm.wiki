@@ -1,21 +1,5 @@
 # Build
 
-Table of Contents
-
-* [Prerequisite Packages](#prerequisite-packages)
-  * [Optional](#optional)
-* [Fedora Installation](#fedora-installation)
-* [Ubuntu Installation](#ubuntu-installation)
-* [Partio for Houdini](#partio-for-houdini-sfx-visualization)
-* [KaHIP for Domain Decomposition](#kahip-installation-for-domain-decomposition)
-* [Compile](#compile)
-  * [Compile mpm or mpmtest](#compile-mpm-or-mpmtest)
-  * [Compile without tests](#compile-without-tests)
-  * [Compile with MPI](#compile-with-mpi)
-  * [Compile with Ninja](#compile-with-ninja-build-system)
-  * [Compile with Partio](#compile-with-partio-viz-support)
-
-
 ### Prerequisite packages
 > The following prerequisite packages can be found in the docker image:
 
