@@ -12,19 +12,19 @@
 ⚠ This document reflects the contributions of team members as of August 2020.
 
 ## MPM Framework
-* Krishna Kumar, UT Austin, USA. [krishnak@utexas.edu](krishnak@utexas.edu)
+* Krishna Kumar, UT Austin, USA.
 * Shyamini Kularathna, UC Berkeley, USA.
-* Ezra Tjung, UC Berkeley, USA. [ezrayst@gmail.com](ezrayst@gmail.com)
+* Ezra Tjung, UC Berkeley, USA.
 * Christopher Wilkes, University of Cambridge, UK.
-* Tianchi Zhao, UC Berkeley, USA. [ztc@tongji.edu.cn](ztc@tongji.edu.cn)
-* Thiago Araujo, UT Austin, USA. [thiago.araujo@utexas.edu](thiago.araujo@utexas.edu)
+* Tianchi Zhao, UC Berkeley, USA.
+* Thiago Araujo, UT Austin, USA.
 * Bodhinanda Chandra, UC Berkeley, USA.
-* Weijian Liang, UC Berkeley, USA and HKUST, HK. [wliangab@ust.hk](wliangab@ust.hk)
+* Weijian Liang, UC Berkeley, USA and HKUST, HK.
 * Jeffrey Salmond, University of Cambridge, UK.
-* Wentao Xu, University of Pennsylvania, USA. [wentaoxu@seas.upenn.edu](wentaoxu@seas.upenn.edu)
+* Wentao Xu, University of Pennsylvania, USA.
 * Xinyi Qian, UC Berkeley, USA.
-* Joel Given, UC Berkeley, USA. [joelgiven@berkeley.edu](joelgiven@berkeley.edu)
-* Yong Liang, UC Berkeley, USA. [yliang_sn@berkeley.edu](yliang_sn@berkeley.edu)
+* Joel Given, UC Berkeley, USA.
+* Yong Liang, UC Berkeley, USA.
 
 ## Generalized Interpolation Material Point Method
 * Christopher Wilkes
