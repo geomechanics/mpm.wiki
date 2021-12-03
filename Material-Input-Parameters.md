@@ -51,7 +51,7 @@ Associated shear and pressure wave velocities are defined via the relationships 
 * `"poisson_ratio"` is the constant elastic parameter Poisson's ratio. 
 * `"tau0"` is the shear yield stress.
 * `"mu"` is the constant plastic viscosity.
-* `"critical_shear_rate" is the critical yielding shear rate. 
+* `"critical_shear_rate"` is the critical yielding shear rate. 
 * `"incompressible"` flag is set `true` for incompressible materials. 
 
 Details of the constitutive equations for non-Newtonian fluids are provided in [2]. The general Bingham model is from [3].
