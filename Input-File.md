@@ -1,23 +1,5 @@
 # Input JSON
 
-Table of Contents  
-* [Overall Structure](#overall-structure)
-* [Mesh](#mesh)
-  * [Input Mesh Files](#input-mesh-files)
-  * [Boundary Conditions](#boundary-conditions)
-  * [Cell Type](#cell-type)
-* [Particles](#particles)  
-* [Materials](#materials)  
-* [Material Sets](#material-sets)
-* [External Loading Conditions](#external-loading-conditions) 
-* [Math Functions](#math-functions)
-* [Analysis](#analysis)
-  * [Type](#type)
-  * [Scheme](#scheme)
-  * [Resume](#resume)
-  * [Damping](#damping)
-* [Post Processing](#post-processing)
-
 
 ## Overall Structure
 
