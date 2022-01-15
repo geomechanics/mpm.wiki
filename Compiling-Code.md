@@ -14,6 +14,7 @@
 * [OpenMP 5.0](https://www.openmp.org/specifications/)
 * [Partio](https://github.com/wdas/partio)
 * [VTK](https://www.vtk.org/)
+* [PETSc](https://gitlab.com/petsc/petsc)
 
 ### Fedora installation
 
