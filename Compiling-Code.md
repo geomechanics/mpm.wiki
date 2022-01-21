@@ -88,10 +88,22 @@ git clone https://github.com/kahip/kahip && cd kahip
 sh ./compile_withcmake.sh
 ```
 
-## Compile
-> See https://mpm-doc.cb-geo.com/ for more detailed instructions. 
+## Download and Installation
+In order to obtain the source code, you will need to clone the repository using git. You can install git through the following command in Linux Ubuntu:
+```Shell
+sudo apt-get install git
+```
 
-0. Run `mkdir build && cd build && cmake -DCMAKE_CXX_COMPILER=g++ ..`.
+Once git is installed you can fetch the code by using this command in a terminal:
+
+```Shell
+git clone https://github.com/geomechanics/mpm.git mpm
+```
+Alternatively, one can go to our [GitHub](https://github.com/geomechanics/mpm), click the green "Code" button, and "Download ZIP" to manually download the compressed `.zip` folder.
+
+## Compile
+
+0. Go to the downloaded mpm folder and run `mkdir build && cd build && cmake -DCMAKE_CXX_COMPILER=g++ ..`
 
 1. Run `make clean && make -jN` (where N is the number of cores).
 
