@@ -1,4 +1,4 @@
-# Build
+## Build
 
 ### Prerequisite packages
 > The following prerequisite packages can be found in the docker image:
