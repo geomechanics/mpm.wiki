@@ -18,7 +18,7 @@
 
 ## Material models
 * Infinitesimal strain
-  * [Linear elastic]()
+  * [Linear Elastic]()
   * [Mohr-Coulomb]()
   * [Modified Cam-Clay]()
   * [NorSand]()
