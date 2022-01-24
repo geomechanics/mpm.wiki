@@ -1,4 +1,3 @@
-# Bingham
 ```JSON
 {
 
