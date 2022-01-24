@@ -189,7 +189,7 @@ The `materials` object defines that material types are used in analysis. Availab
 * Modified Cam Clay
 * Bonded NorSand
 
-Check out material `.tcc` files for further details. 
+Check out the links in the right-hand sidebar further details. 
 
 ## Material Sets
 
