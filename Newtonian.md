@@ -1,4 +1,3 @@
-# Newtonian
 ```JSON
 {
 
