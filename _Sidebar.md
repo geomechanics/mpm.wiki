@@ -1,4 +1,4 @@
-## Project information
+## Project Information
 * [Home](https://github.com/geomechanics/mpm/wiki)
 * [Authors](https://github.com/geomechanics/mpm/wiki/Authors)
 * [Copyright and license](https://github.com/geomechanics/mpm/blob/master/license.md)
@@ -16,7 +16,7 @@
 * [Two-phase MPM solver]()
 * [Using higher-order basis functions]()
 
-## Material models
+## Material Models
 * Infinitesimal strain
   * [Linear Elastic](Linear-Elastic)
   * [Mohr-Coulomb](Mohr-Coulomb)
