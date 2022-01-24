@@ -1,4 +1,3 @@
-## Linear Elastic
 ```JSON
 {
 
