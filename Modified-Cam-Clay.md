@@ -1,4 +1,3 @@
-## Modified Cam Clay
 ```JSON
 {
 
