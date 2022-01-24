@@ -1,3 +1,13 @@
+## Additional packages
+### KaHIP installation for domain decomposition
+
+```shell
+git clone https://github.com/kahip/kahip && cd kahip
+sh ./compile_withcmake.sh
+```
+### PETSc installation for linear solver
+
+
 ## Compile with MPI
 
 The CB-Geo mpm code can be compiled with `MPI` to distribute the workload across compute nodes in a cluster.
