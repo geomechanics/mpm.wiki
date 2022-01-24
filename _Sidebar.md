@@ -24,5 +24,5 @@
   * [NorSand]()
 * Finite strain
 * Fluids
-  * [Newtonian]()
-  * [Bingham]()
+  * [Bingham](Bingham)
+  * [Newtonian](Newtonian)
