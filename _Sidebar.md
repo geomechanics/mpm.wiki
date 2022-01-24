@@ -5,7 +5,7 @@
 * [Benckmark and examples](https://github.com/geomechanics/mpm-examples)
 
 ## Getting Started
-* [Prerequisite packages]()
+* [Prerequisite packages](https://github.com/geomechanics/mpm/wiki/Build-and-prerequisite-packages)
 * [Compiling Geomechanics MPM in Linux](https://github.com/geomechanics/mpm/wiki/Compiling-Code)
 * [Advanced compilation with MPI]()
 
