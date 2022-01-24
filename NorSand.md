@@ -1,4 +1,3 @@
-## NorSand
 ```JSON
 {
 
