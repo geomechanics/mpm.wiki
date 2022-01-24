@@ -1,6 +1,3 @@
-# Input JSON
-
-
 ## Overall Structure
 
 Geomechanics MPM uses a `JSON` input file. The following file structure is used.
