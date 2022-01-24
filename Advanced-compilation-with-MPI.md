@@ -5,7 +5,7 @@
 git clone https://github.com/kahip/kahip && cd kahip
 sh ./compile_withcmake.sh
 ```
-### PETSc installation for linear solver
+### PETSc installation for parallel linear solver
 To be added
 
 
