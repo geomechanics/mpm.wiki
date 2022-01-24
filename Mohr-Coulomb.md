@@ -1,4 +1,3 @@
-## Mohr Coulomb
 ```JSON
 {
 
