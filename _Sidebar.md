@@ -7,7 +7,7 @@
 ## Getting Started
 * [Prerequisite packages](https://github.com/geomechanics/mpm/wiki/Build-and-prerequisite-packages)
 * [Compiling Geomechanics MPM in Linux](https://github.com/geomechanics/mpm/wiki/Compiling-code-in-Linux)
-* [Advanced compilation with MPI]()
+* [Advanced compilation with MPI](https://github.com/geomechanics/mpm/wiki/Compile-with-MPI)
 
 ## Input File
 * [Explicit single-phase MPM](https://github.com/geomechanics/mpm/wiki/Input-File)
