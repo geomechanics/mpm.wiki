@@ -27,28 +27,7 @@ Alternatively, one can go to our [GitHub](https://github.com/geomechanics/mpm), 
 
 To compile without tests run: `mkdir build && cd build && cmake -DMPM_BUILD_TESTING=Off  -DCMAKE_CXX_COMPILER=g++ ..`.
 
-### Compile with MPI
-
-The CB-Geo mpm code can be compiled with `MPI` to distribute the workload across compute nodes in a cluster.
-
-Additional steps to load `OpenMPI` on Fedora:
-
-```
-source /etc/profile.d/modules.sh
-export MODULEPATH=$MODULEPATH:/usr/share/modulefiles
-module load mpi/openmpi-x86_64
-```
-
-Compile with OpenMPI (with halo exchange):
-
-```
-mkdir build && cd build 
-export CXX_COMPILER=mpicxx
-cmake -DCMAKE_BUILD_TYPE=Release -DKAHIP_ROOT=~/workspace/KaHIP/ -DHALO_EXCHANGE=On ..
-make -jN
-```
-
-To enable halo exchange set `-DHALO_EXCHANGE=On` in `CMake`. Halo exchange is a better MPI communication protocol, however, use this only for larger number of MPI tasks (> 4).
+## Advanced
 
 ### Compile with Ninja build system
 
