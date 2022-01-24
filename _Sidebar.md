@@ -10,7 +10,7 @@
 * [Advanced compilation with MPI](https://github.com/geomechanics/mpm/wiki/Advanced-compilation-with-MPI)
 
 ## Input File
-* [Explicit single-phase MPM](https://github.com/geomechanics/mpm/wiki/Input-File)
+* [Explicit single-phase MPM](Explicit-Single-Phase-MPM)
 * [Implicit linear and nonlinear schemes]()
 * [Semi-implicit Navier Stokes solver]()
 * [Two-phase MPM solver]()
