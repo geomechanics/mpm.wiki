@@ -1,5 +1,3 @@
-### Compile with MPI
-
 The CB-Geo mpm code can be compiled with `MPI` to distribute the workload across compute nodes in a cluster.
 
 Additional steps to load `OpenMPI` on Fedora:
