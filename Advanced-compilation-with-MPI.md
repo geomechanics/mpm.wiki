@@ -6,6 +6,7 @@ git clone https://github.com/kahip/kahip && cd kahip
 sh ./compile_withcmake.sh
 ```
 ### PETSc installation for linear solver
+To be added
 
 
 ## Compile with MPI
