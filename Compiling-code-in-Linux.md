@@ -13,11 +13,9 @@ Alternatively, one can go to our [GitHub](https://github.com/geomechanics/mpm), 
 
 ## Compile
 
-0. Go to the downloaded mpm folder and run `mkdir build && cd build && cmake -DCMAKE_CXX_COMPILER=g++ ..`
+0. Go to the downloaded mpm folder and run `mkdir build && cd build && cmake -DCMAKE_CXX_COMPILER=g++ -DNO_KAHIP=True ..`
 
 1. Run `make clean && make -jN` (where N is the number of cores).
-
-> To compile without KaHIP partitioning use `cmake -DNO_KAHIP=True ..`
 
 ### Compile mpm or mpmtest
 
