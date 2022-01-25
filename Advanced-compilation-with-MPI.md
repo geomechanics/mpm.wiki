@@ -80,8 +80,16 @@ source /etc/profile.d/modules.sh
 export MODULEPATH=$MODULEPATH:/usr/share/modulefiles
 module load mpi/openmpi-x86_64
 ```
+Compile with OpenMPI (with **halo exchange**):
 
-Compile with OpenMPI (with halo exchange and PETSc):
+```
+mkdir build && cd build 
+export CXX_COMPILER=mpicxx
+cmake -DCMAKE_BUILD_TYPE=Release -DKAHIP_ROOT=~/workspace/KaHIP/ -DHALO_EXCHANGE=On ..
+make -jN
+
+
+Compile with OpenMPI (with `halo exchange` and **PETSc**):
 
 ```
 mkdir build && cd build 
