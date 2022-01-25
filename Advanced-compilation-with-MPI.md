@@ -1,7 +1,7 @@
 ## Additional packages
 
 ### PETSc installation for parallel linear solver
-In order to compile PETSc and run it concurrently in our MPM code, the following step-by-step commands are suggested.
+In order to compile PETSc and run it concurrently in our MPM code, the following step-by-step commands are suggested. Note that, PETSc is only needed to run semi-implicit and fully implicit solvers. One can run the explicit solvers without installing PETSc.
 
 #### Removing some previously installed libraries
 First, since it is required to use the same version of OpenMPI to compile PETSc and MPM, we have to first uninstall some pre-installed libraries.
