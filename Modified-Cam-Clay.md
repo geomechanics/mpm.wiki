@@ -6,7 +6,7 @@
             "id" : 0,
             "type": "ModifiedCamClay2D",
             "density": 2000,
-            "youngs_modulus": 2E7,
+            "shear_modulus": 2E7,
             "poisson_ratio": 0.3,
             "ocr": 1,
             "pc0": 6.0E+6,
@@ -35,7 +35,7 @@
 * `"id"` is the material ID corresponding to a subset (or all) of the generated material points.
 * `"type"` is either `"ModifiedCamClay2D"` or `"ModifiedCamClay3D"`. 
 * `"density"` is material density. 
-* `"youngs_modulus"` is the constant elastic parameter Young's modulus. 
+* `"shear_modulus"` is the constant elastic parameter shear modulus. 
 * `"poisson_ratio"` is the constant elastic parameter Poisson's ratio. 
 * `"ocr"` is the over consolidation ratio.
 * `"pc0"` is the initial preconsolidation pressure.
