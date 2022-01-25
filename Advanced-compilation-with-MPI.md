@@ -89,7 +89,7 @@ cmake -DCMAKE_BUILD_TYPE=Release -DKAHIP_ROOT=~/workspace/KaHIP/ -DHALO_EXCHANGE
 make -jN
 ```
 
-Compile with OpenMPI (with `halo exchange` and **PETSc**):
+Compile with OpenMPI (with **halo exchange** and **PETSc**):
 
 ```
 mkdir build && cd build 
