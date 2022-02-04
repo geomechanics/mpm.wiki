@@ -14,7 +14,7 @@
 * [Implicit linear and nonlinear schemes](Implicit-Linear-and-Nonlinear-Schemes)
 * [Semi-implicit Navier Stokes solver](Semi-implicit-Navier-Stokes-Solver)
 * [Two-phase MPM solver](Two-Phase-MPM-Solver)
-* [Using higher-order basis functions]()
+* [Using higher-order basis functions](Using-Higher-Order-Basis-Functions)
 
 ## Material Models
 * Infinitesimal strain
