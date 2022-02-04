@@ -12,7 +12,7 @@
 ## Input File
 * [Explicit single-phase MPM](Explicit-Single-Phase-MPM)
 * [Implicit linear and nonlinear schemes](Implicit-Linear-and-Nonlinear-Schemes)
-* [Semi-implicit Navier Stokes solver]()
+* [Semi-implicit Navier Stokes solver](Semi-implicit-Navier-Stokes-Solver)
 * [Two-phase MPM solver]()
 * [Using higher-order basis functions]()
 
