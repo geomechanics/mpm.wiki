@@ -1,13 +1,14 @@
 ## Project Information
 * [Home](https://github.com/geomechanics/mpm/wiki)
-* [Authors](https://github.com/geomechanics/mpm/wiki/Authors)
+* [Authors](Authors)
+* [Citation](Citation)
 * [Copyright and license](https://github.com/geomechanics/mpm/blob/master/license.md)
 * [Benckmark and examples](https://github.com/geomechanics/mpm-examples)
 
 ## Getting Started
-* [Prerequisite packages](https://github.com/geomechanics/mpm/wiki/Build-and-prerequisite-packages)
-* [Compiling Geomechanics MPM in Linux](https://github.com/geomechanics/mpm/wiki/Compiling-code-in-Linux)
-* [Advanced compilation with MPI](https://github.com/geomechanics/mpm/wiki/Advanced-compilation-with-MPI)
+* [Prerequisite packages](Build-and-prerequisite-packages)
+* [Compiling Geomechanics MPM in Linux](Compiling-code-in-Linux)
+* [Advanced compilation with MPI](Advanced-compilation-with-MPI)
 
 ## Input File
 * [Explicit single-phase MPM](Explicit-Single-Phase-MPM)
