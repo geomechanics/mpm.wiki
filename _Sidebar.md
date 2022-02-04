@@ -1,6 +1,6 @@
 ## Project Information
 * [Home](https://github.com/geomechanics/mpm/wiki)
-* [Authors](Authors)
+* [Authors](https://github.com/geomechanics/mpm/blob/master/AUTHORS.md)
 * [Citation](Citation)
 * [Copyright and license](https://github.com/geomechanics/mpm/blob/master/license.md)
 * [Benckmark and examples](https://github.com/geomechanics/mpm-examples)
