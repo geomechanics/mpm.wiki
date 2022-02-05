@@ -17,13 +17,15 @@ Alternatively, one can go to our [GitHub](https://github.com/geomechanics/mpm), 
 
 1. Run `make clean && make -jN` (where N is the number of cores).
 
+Note: check number of cores with `lscpu`
+
 ### Compile mpm or mpmtest
 
 * To compile either `mpm` or `mpmtest` alone, run `make mpm -jN` or `make mpmtest -jN` (where N is the number of cores).
 
 ### Compile without tests
 
-To compile without tests run: `mkdir build && cd build && cmake -DMPM_BUILD_TESTING=Off  -DCMAKE_CXX_COMPILER=g++ ..`.
+To compile without tests run: `mkdir build && cd build && cmake -DMPM_BUILD_TESTING=Off  -DCMAKE_CXX_COMPILER=g++ -DNO_KAHIP=True ..`.
 
 ## Advanced
 
