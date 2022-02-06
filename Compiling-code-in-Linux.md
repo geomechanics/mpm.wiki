@@ -25,7 +25,7 @@ Note: check number of cores with `lscpu`
 
 ### Compile without tests
 
-To compile without tests run: `mkdir build && cd build && cmake -DMPM_BUILD_TESTING=Off  -DCMAKE_CXX_COMPILER=g++ -DNO_KAHIP=True ..`.
+To compile without tests run: `mkdir build && cd build && cmake -DMPM_BUILD_TESTING=Off  -DCMAKE_CXX_COMPILER=g++ -DNO_KAHIP=True ..`
 
 ## Advanced
 
