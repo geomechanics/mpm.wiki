@@ -37,7 +37,7 @@
 * `"density"` is material density. 
 * `"shear_modulus"` is the constant elastic parameter shear modulus. 
 * `"poisson_ratio"` is the constant elastic parameter Poisson's ratio. 
-* `"ocr"` is the over consolidation ratio.
+* `"ocr"` is the over consolidation ratio. _OCR can be replaced with porosity or initial void ratio values._
 * `"pc0"` is the initial preconsolidation pressure.
 * `"m"` is the slope of the critical line.
 * `"lambda"` is the virgin compression index.
