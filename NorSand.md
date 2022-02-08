@@ -42,7 +42,7 @@
 * `"gamma"` is the void ratio at the reference pressure.
 * `"chi"` is the dilatancy coefficient.
 * `"hardening_modulus"` is the hardening modulus.
-* `"void_ratio_initial"` is the initial void ratio.
+* `"void_ratio_initial"` is the initial void ratio. _Initial void ratio be replaced with porosity._
 * `"p_image_initial"` is the initial mean stress image (i.e., the intersection between the yield surface and critical state line).
 * `"bond_model"` flag is set `true` for the bonded behavior.
 * `"p_cohesion_initial"` is the initial cohesive pressure enhancement. 
