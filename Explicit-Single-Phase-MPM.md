@@ -362,7 +362,7 @@ The `post_processing` object defines what output files are generated.
 
 ### VTK
 
-Available VTK files include `stresses`, `strains`, `displacements`, and `velocities`.
+Available VTK files include `mass`, `volume`, `mass_density`, `displacements`, `velocities`, `normals`, `strains`, and `stresses`.
 
 ### VTK State Variables
 
