@@ -1,3 +1,1 @@
-```
-TODO
-```
+`VTK` files will be generated based on the user inputs within the `"post-processing"` section of the input file. [ParaView](https://www.paraview.org/) is the recommended visualization software. Meshes are best represented as a `surface` type (default setting); material points are best represetned as a `Point Gaussian` type.
