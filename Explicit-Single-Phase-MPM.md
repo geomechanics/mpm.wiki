@@ -123,7 +123,7 @@ The following cell types are currently supported.
 |ED2Q8      | 2D Quadrilateral 8-noded element           |
 |ED2Q9      | 2D Quadrilateral 9-noded element           |
 |ED2Q16G    | 2D GIMP Quadrilateral 4-noded element      |
-|ED2QP2B    | 2D Quadratic BSpline Quadrilateral element |
+|ED2Q4P2B   | 2D Quadratic BSpline Quadrilateral element |
 |ED3H8      | 3D Hexahedron 8-noded element              |
 |ED3H20     | 3D Hexahedron 20-noded element             |
 |ED3H64     | 3D GIMP Hexahedron 64-noded element        |
