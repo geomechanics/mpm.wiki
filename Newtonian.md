@@ -5,9 +5,9 @@
         {
             "id": 0,
             "type": "Newtonian2D",
-            "density": 2000,
-            "bulk_modulus": 100e6,
-            "dynamic_viscosity": 0.5,
+            "density": 1000,
+            "bulk_modulus": 2.2e9,
+            "dynamic_viscosity": 8.9e-5,
             "incompressible": false
         }
     ]
