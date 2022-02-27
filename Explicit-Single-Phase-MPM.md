@@ -4,7 +4,7 @@ Geomechanics MPM uses a `JSON` input file. The following file structure is used.
 
 ```JSON
 {
-    "title": "Exmaple Title",
+    "title": "Example Title",
     "mesh": {
         
     },
@@ -82,7 +82,7 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
 ```
 
 * `"isoparametric"` flag is set `true` for unstructured (non-prismatic) elementes. 
-* `"check_diplicates"` flag is set `true` to check for repeating material points within the model. 
+* `"check_duplicates"` flag is set `true` to check for repeating material points within the model. 
 * `"io_type"` is either `"Ascii2D"` or `"Ascii3D"`.
 * `"node_type"` is either `"N2D"` or `"N3D"`.
 
@@ -115,21 +115,25 @@ For friction constraints:
 
 The following cell types are currently supported. 
 
-|Cell type  | Description                           |
-|-----------|---------------------------------------|
-|ED2T2      | 2D Triangle 3-noded element           |
-|ED2T6      | 2D Triangle 3-noded element           |
-|ED2Q4      | 2D Quadrilateral 4-noded element      |
-|ED2Q8      | 2D Quadrilateral 8-noded element      |
-|ED2Q9      | 2D Quadrilateral 9-noded element      |
-|ED2Q16G    | 2D GIMP Quadrilateral 4-noded element |
-|ED3H8      | 3D Hexahedron 8-noded element         |
-|ED3H20     | 3D Hexahedron 20-noded element        |
-|ED3H64     | 3D GIMP Hexahedron 64-noded element   |
+|Cell type  | Description                                |
+|-----------|--------------------------------------------|
+|ED2T2      | 2D Triangle 3-noded element                |
+|ED2T6      | 2D Triangle 3-noded element                |
+|ED2Q4      | 2D Quadrilateral 4-noded element           |
+|ED2Q8      | 2D Quadrilateral 8-noded element           |
+|ED2Q9      | 2D Quadrilateral 9-noded element           |
+|ED2Q16G    | 2D GIMP Quadrilateral 4-noded element      |
+|ED2QP2B    | 2D Quadratic BSpline Quadrilateral element |
+|ED3H8      | 3D Hexahedron 8-noded element              |
+|ED3H20     | 3D Hexahedron 20-noded element             |
+|ED3H64     | 3D GIMP Hexahedron 64-noded element        |
+|ED3H8P2B   | 3D Quadratic BSpline Hexahedron element    |
+
+To run elements with higher-order basis function, please see [this page](https://github.com/geomechanics/mpm/wiki/Using-Higher-Order-Basis-Functions).
 
 ## Particles
 
-The `particles` object defines material points from either a ASCII file or the built-in Gauss point generator. 
+The `particles` object defines material points from either an ASCII file or the built-in Gauss point generator. 
 
 ```JSON
 {
@@ -180,13 +184,13 @@ For particles from Gauss generator:
 
 ## Materials
 
-The `materials` object defines that material types are used in analysis. Available materials include:
+The `materials` object defines that material types are used in the analysis. Available materials include:
 * Linear Elastic
 * Mohr-Coulomb
 * Modified Cam Clay
 * Bonded NorSand
 
-Check out the links in the right-hand sidebar further details. 
+Check out the links in the right-hand sidebar for further details. 
 
 ## Material Sets
 
@@ -213,7 +217,7 @@ The `external_loading_conditions` object specifies gravity, nodal forces, and pa
 {
 
     "external_loading_conditions": {
-        "gravity": [0.0, -9.81],
+        "gravity": [0.0, -9.81, 0.0],
         "concentrated_nodal_forces": [
             {
                 "nset_id": 0,
@@ -333,7 +337,7 @@ Resume is optional.
 
 ### Damping
 
-Damping is optional. Currently only Cundall damping can be specified. 
+Damping is optional. Currently, only Cundall damping can be specified. 
 
 ## Post Processing
 
@@ -348,7 +352,6 @@ The `post_processing` object defines what output files are generated.
         "vtk": [ ],
         "vtk_statevars": [
             {
-                "phase_id": 0,
                 "statevars": [ ]
             }
         ]
@@ -358,7 +361,7 @@ The `post_processing` object defines what output files are generated.
 ```
 
 * `"output_steps"` is the number of steps between generated files. 
-* `"path"` is where output files will be saved; path will be generated if it does not already exist. 
+* `"path"` is where output files will be saved; the path will be generated if it does not already exist. 
 
 ### VTK
 
@@ -366,4 +369,4 @@ Available VTK files include `mass`, `volume`, `mass_density`, `displacements`, `
 
 ### VTK State Variables
 
-State variables are generated based on their phase ID (e.g., solid is `0`, liquid is `1`). Available state variables are material dependent. 
+Available state variables are material-dependent. 
