@@ -62,6 +62,17 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
                     "friction": 0.5
                 }
             ],
+            "absorbing_constraints": [
+                {
+                    "nset_id" : 2,
+                    "dir" : 2,
+                    "delta" : 1.5,
+                    "h_min" : 3,
+                    "a" : 1.0,
+                    "b" : 1.0,
+                    "position" : "corner"
+                }
+            ],
             "nodal_euler_angles": "nodal-euler-angles.txt",
             "particles_velocity_constraints": [
                 {
