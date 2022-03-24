@@ -122,6 +122,17 @@ For friction constraints:
 * `"sign_n"` is the sign of the normal vector to the friction plane `(-1|+1)`.
 * `"friction"` is the frictional coefficient. 
 
+For absorbing boundary constraints:
+
+* `"nset_id"` correspond to defined nodal sets within the entity sets JSON file.
+* `"dir"` is the direction `(0|1|2)` that corresponds to compression wave (p-wave) travel.
+* `"delta"` is the virtual thickness that controls spring stiffness and thus boundary dispalcements. 
+* `"h_min"` is the mean cell length.
+* `"a"` is the dimensionless dashpot factor corresponding to compression waves (p-waves), typically 1.
+* `"b"` is the dimensionless dashpot factor corresponding to shear waves (s-waves), typically 1.
+* `"position"` indicates where nodes are located within the model. Possible locations for nodes include `"corner"`, `"edge"`, and `"face"`.
+* _Current absorbing boundary implementation is developed for square mesh using linear basis functions._
+
 ### Cell Type
 
 The following cell types are currently supported. 
