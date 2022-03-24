@@ -109,7 +109,7 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
 
 ### Boundary Conditions
 
-Optional boundary conditions include nodal friction constraints, velocity constraints, and Euler angles, as well as particle velocity constraints. 
+Optional boundary conditions include nodal friction constraints, velocity constraints, absorbing boundary constraints, and Euler angles, as well as particle velocity constraints. 
 
 For nodal and velocity constraints:
 * `"nset_id"` and `"pset_id"` correspond to defined sets within the entity sets JSON file.
@@ -128,8 +128,8 @@ For absorbing boundary constraints:
 * `"dir"` is the direction `(0|1|2)` that corresponds to compression wave (p-wave) travel.
 * `"delta"` is the virtual thickness that controls spring stiffness and thus boundary dispalcements. 
 * `"h_min"` is the mean cell length.
-* `"a"` is the dimensionless dashpot factor corresponding to compression waves (p-waves), typically 1.
-* `"b"` is the dimensionless dashpot factor corresponding to shear waves (s-waves), typically 1.
+* `"a"` is an optional dimensionless dashpot factor corresponding to compression waves (p-waves); default is 1.
+* `"b"` is an optional dimensionless dashpot factor corresponding to shear waves (s-waves); default is 1.
 * `"position"` indicates where nodes are located within the model. Possible locations for nodes include `"corner"`, `"edge"`, and `"face"`.
 * _Current absorbing boundary implementation is developed for square mesh using linear basis functions._
 
