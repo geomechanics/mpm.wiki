@@ -132,6 +132,8 @@ For absorbing boundary constraints:
 * `"b"` is an optional dimensionless dashpot factor corresponding to shear waves (s-waves); default is 1.
 * `"position"` indicates where nodes are located within the model. Possible locations for nodes include `"corner"`, `"edge"`, and `"face"`.
 * _Current absorbing boundary implementation is developed for square mesh using linear basis functions._
+* _Current absorbing boundary implementation is developed for only homogenous material._
+* _Current absorbing boundary implementation is developed for non-MPI simulations._
 
 ### Cell Type
 
