@@ -122,7 +122,7 @@ For acceleration constraints:
 * `"math_function_id"` corresponds to IDs for defined `"math_functions"`. 
 * `"dir"` is the direction of the constraint `(0|1|2)`.
 * `"acceleration"` is the magnitude of acceleration scaling (i.e., `"acceleration": 1` is no scaling).
-* _Nodal velocity constraints can be passed as a `.txt` file with each row corresponding to each constraint._
+* _Nodal acceleration constraints can be passed as a `.txt` file with each row corresponding to each constraint._
 
 For nodal and particle velocity constraints:
 * `"nset_id"` and `"pset_id"` correspond to defined sets within the entity sets JSON file.
