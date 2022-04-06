@@ -117,6 +117,13 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
 
 Optional boundary conditions include nodal friction constraints, velocity constraints, absorbing boundary constraints, and Euler angles, as well as particle velocity constraints. 
 
+For acceleration constraints:
+* `"nset_id"` corresponds to defined nodal sets within the entity sets JSON file.
+* `"math_function_id"` corresponds to IDs for defined `"math_functions"`. 
+* `"dir"` is the direction of the constraint `(0|1|2)`.
+* `"acceleration"` is the magnitude of acceleration scaling (i.e., `"acceleration": 1` is no scaling).
+* _Nodal velocity constraints can be passed as a `.txt` file with each row corresponding to each constraint._
+
 For nodal and particle velocity constraints:
 * `"nset_id"` and `"pset_id"` correspond to defined sets within the entity sets JSON file.
 * `"dir"` is the direction of the constraint `(0|1|2)`.
@@ -124,7 +131,7 @@ For nodal and particle velocity constraints:
 * _Nodal velocity constraints can be passed as a `.txt` file with each row corresponding to each constraint._
 
 For friction constraints:
-* `"nest_id"` correspond to defined nodal sets within the entity sets JSON file.
+* `"nest_id"` corresponds to defined nodal sets within the entity sets JSON file.
 * `"dir"` is the direction of resistance `(0|1|2)`.
 * `"sign_n"` is the sign of the normal vector to the friction plane `(-1|+1)`.
 * `"friction"` is the frictional coefficient. 
@@ -132,7 +139,7 @@ For friction constraints:
 
 For absorbing boundary constraints:
 
-* `"nset_id"` correspond to defined nodal sets within the entity sets JSON file.
+* `"nset_id"` corresponds to defined nodal sets within the entity sets JSON file.
 * `"dir"` is the direction `(0|1|2)` that corresponds to compression wave (p-wave) travel.
 * `"delta"` is the virtual thickness that controls spring stiffness and thus boundary dispalcements. 
 * `"h_min"` is the mean cell length.
