@@ -52,6 +52,9 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
                     "nset_id": 0,
                     "dir": 1,
                     "velocity": 0.0
+                }, 
+                {
+                    "file": "velocity_constraints_inputs.txt",
                 }
             ],
             "friction_constraints": [
@@ -60,6 +63,9 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
                     "dir": 1,
                     "sign_n": -1,
                     "friction": 0.5
+                },
+                {
+                    "file": "friction_constraints_inputs.txt",
                 }
             ],
             "absorbing_constraints": [
