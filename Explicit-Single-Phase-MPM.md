@@ -115,12 +115,14 @@ For nodal and particle velocity constraints:
 * `"nset_id"` and `"pset_id"` correspond to defined sets within the entity sets JSON file.
 * `"dir"` is the direction of the constraint `(0|1|2)`.
 * `"velocity"` is the specified velocity in declared direction.
+* _Nodal velocity constraints can be passed as a `.txt` file with each row corresponding to each constraint._
 
 For friction constraints:
 * `"nest_id"` correspond to defined nodal sets within the entity sets JSON file.
 * `"dir"` is the direction of resistance `(0|1|2)`.
 * `"sign_n"` is the sign of the normal vector to the friction plane `(-1|+1)`.
 * `"friction"` is the frictional coefficient. 
+* _Nodal friction constraints can be passed as a `.txt` file with each row corresponding to each constraint._
 
 For absorbing boundary constraints:
 
