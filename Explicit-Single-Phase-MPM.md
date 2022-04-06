@@ -122,20 +122,20 @@ For acceleration constraints:
 * `"math_function_id"` corresponds to IDs for defined `"math_functions"`. 
 * `"dir"` is the direction of the constraint `(0|1|2)`.
 * `"acceleration"` is the magnitude of acceleration scaling (i.e., `"acceleration": 1` is no scaling).
-* _Nodal acceleration constraints can be passed as a `.txt` file with each row corresponding to each constraint._
+* _Nodal acceleration constraints can be input as a `.txt` file with each row corresponding to each constraint._
 
 For nodal and particle velocity constraints:
 * `"nset_id"` and `"pset_id"` correspond to defined sets within the entity sets JSON file.
 * `"dir"` is the direction of the constraint `(0|1|2)`.
 * `"velocity"` is the specified velocity in declared direction.
-* _Nodal velocity constraints can be passed as a `.txt` file with each row corresponding to each constraint._
+* _Nodal velocity constraints can be input as a `.txt` file with each row corresponding to each constraint._
 
 For friction constraints:
 * `"nest_id"` corresponds to defined nodal sets within the entity sets JSON file.
 * `"dir"` is the direction of resistance `(0|1|2)`.
 * `"sign_n"` is the sign of the normal vector to the friction plane `(-1|+1)`.
 * `"friction"` is the frictional coefficient. 
-* _Nodal friction constraints can be passed as a `.txt` file with each row corresponding to each constraint._
+* _Nodal friction constraints can be input as a `.txt` file with each row corresponding to each constraint._
 
 For absorbing boundary constraints:
 
@@ -303,7 +303,12 @@ The `math_function` object defines how loads change over time.
             "type": "Linear",
             "xvalues": [0.0, 1.0, 10.0],
             "fxvalues": [0.0, 1.0, 1.0]
-        }
+        },
+        {
+            "id": 1,
+            "type": "Linear",
+            "file": "math_function_input.csv"
+        },
     ]
 
 }
@@ -313,6 +318,7 @@ The `math_function` object defines how loads change over time.
 * `"type"` is currently limited to linear functions. 
 * `"xvalues"` is the model time. 
 * `"fxvalues"` is the relative weight of the force or traction magnitude defined in the loading conditions. 
+* _Math functions can be input as a `.csv` file with each row corresponding to the pair [x, f(x)]._
 
 ## Analysis
 
