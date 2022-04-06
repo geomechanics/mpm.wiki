@@ -115,7 +115,7 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
 
 ### Boundary Conditions
 
-Optional boundary conditions include nodal friction constraints, velocity constraints, absorbing boundary constraints, and Euler angles, as well as particle velocity constraints. 
+Optional boundary conditions include nodal friction constraints, velocity constraints, acceleration constraints, absorbing boundary constraints, and Euler angles, as well as particle velocity constraints. 
 
 For acceleration constraints:
 * `"nset_id"` corresponds to defined nodal sets within the entity sets JSON file.
