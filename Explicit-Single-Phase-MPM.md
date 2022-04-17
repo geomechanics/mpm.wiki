@@ -120,7 +120,25 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
 
 Optional particles stresses can be input via text file (as shown above). First row of the text file provides the total number of material points. Each subsequent row provides the stress state, using Voigt convention, for each material point in order.
 
-Alternatively... `"isotropic"` flag...
+Alternatively, if the stress in the entire simulation domain is isotropic, the `"isotropic"` option can be specified following this format:
+```JSON 
+{
+    
+        "particles_stresses": {
+            "type": "isotropic",
+            "values": [
+                -10000000,
+                -10000000,
+                -10000000,
+                0.0000000,
+                0.0000000,
+                0.0000000
+            ]
+        }
+
+}
+```
+where the `"values"` are the stresses written in Voigt notation with the following order: _sigma_xx_, _sigma_yy_, _sigma_zz_, _sigma_xy_, _sigma_xz_, and _sigma_yz_.
 
 ### Boundary Conditions
 
