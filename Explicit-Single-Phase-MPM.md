@@ -44,7 +44,10 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
         "mesh": "mesh.txt",
         "entity_sets": "entity_sets.json",
         "particles_volumes": "particles-volume.txt",
-        "particles_stresses": "particles-stresses.txt",
+        "particles_stresses": {
+          "type": "file",
+          "file": "particles-stresses.txt"
+        },
         "particle_cells": "particles-cells.txt",
         "boundary_conditions":{
             "velocity_constraints": [
