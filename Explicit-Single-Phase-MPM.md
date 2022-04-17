@@ -116,6 +116,12 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
 | particles stresses | defines initial particle stresses (Voigt convention) | yes       |
 | particle cells     | defines initial guess of particle location           | yes       |
 
+### Particles Stresses
+
+Optional particles stresses can be input via text file (as shown above). First row of the text file provides the total number of material points. Each subsequent row provides the stress state, using Voigt convention, for each material point in order.
+
+Alternatively... `"isotropic"` flag...
+
 ### Boundary Conditions
 
 Optional boundary conditions include nodal friction constraints, velocity constraints, acceleration constraints, absorbing boundary constraints, and Euler angles, as well as particle velocity constraints. 
