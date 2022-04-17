@@ -132,7 +132,7 @@ For nodal and particle velocity constraints:
 
 For friction constraints:
 * `"nest_id"` corresponds to defined nodal sets within the entity sets JSON file.
-* `"dir"` is the direction of resistance `(0|1|2)`.
+* `"dir"` is the direction tangent to resistance `(0|1|2)`.
 * `"sign_n"` is the sign of the normal vector to the friction plane `(-1|+1)`.
 * `"friction"` is the frictional coefficient. 
 * _Nodal friction constraints can be input as a `.txt` file with each row corresponding to each constraint._
