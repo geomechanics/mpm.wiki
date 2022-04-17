@@ -183,10 +183,10 @@ The `particles` object defines material points from either an ASCII file or the 
                 "check_duplicates": true,
                 "pset_id": 99,
                 "material_id": 0,
-                "particles_type": "P2D",
+                "particle_type": "P2D",
                 "type": "file",
                 "location": "particles.txt",
-                "io_type": "Ascii2D",
+                "io_type": "Ascii2D"
             }
         },
         {
