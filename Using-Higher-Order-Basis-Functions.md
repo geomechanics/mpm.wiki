@@ -34,4 +34,26 @@ Reference:
 * Steffen, M., Kirby, R. M., & Berzins, M. (2008). Analysis and reduction of quadrature errors in the material point method (MPM). International journal for numerical methods in engineering, 76(6), 922-948.
 
 ## Local Maximum Entropy (LME)
-TBA
+To run the Local Maximum Entropy (LME) elements: `ED2T3L`, `ED2Q4L` (2D), and `ED3H8L` (3D), additional settings should be added to the main `.json` file.
+```
+"mesh": {
+          "cell_type": "ED2Q4L",
+          "nonlocal_mesh_properties": {
+			"type": "LME",
+			"gamma": XX,
+			"anisotropy": true, //optional default is false
+                        "mesh_size": YY, //optional (if it is not given, an automatic computation will be done)
+                        "support_tolerance": ZZ //optional default is 1e-6
+          }
+}
+```
+In the `"nonlocal_mesh_properties"` section the following settings are required:
+* `"type"` should be "LME".
+* `"gamma"` is a non-dimensional thermalization parameter.
+* `"anisotropy"` boolean to shift the metric tensor within the LME computation.
+* `"mesh_size"` is the average mesh size, which is assumed to be constant in the current case.
+* `"support_tolerance"` is the threshold magnitude of the shape function value.
+```
+
+Reference:
+* Arroyo, M., & Ortiz, M. (2006). Local maximum‐entropy approximation schemes: a seamless bridge between finite elements and meshfree methods. International journal for numerical methods in engineering, 65(13), 2167-2202.
