@@ -53,7 +53,6 @@ In the `"nonlocal_mesh_properties"` section the following settings are required:
 * `"anisotropy"` boolean to shift the metric tensor within the LME computation.
 * `"mesh_size"` is the average mesh size, which is assumed to be constant in the current case.
 * `"support_tolerance"` is the threshold magnitude of the shape function value.
-```
 
 Reference:
 * Arroyo, M., & Ortiz, M. (2006). Local maximum‐entropy approximation schemes: a seamless bridge between finite elements and meshfree methods. International journal for numerical methods in engineering, 65(13), 2167-2202.
