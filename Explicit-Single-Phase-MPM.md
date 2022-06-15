@@ -310,6 +310,7 @@ For concentrated nodal forces:
 * `"math_function_id"` corresponds to a specific math function defined below.
 * `"dir"` is the direction of the constraint `(0|1|2)`.
 * `"force"` is the concentrated nodal force applied (consistent units).
+* _Nodal forces can be input as a `.txt` file where each line is `nid`, `dir`, and `force`._
 
 For particle surface tractions:
 * `"pset_id"` correspond to defined sets within the entity sets JSON file.
