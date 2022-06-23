@@ -52,10 +52,10 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
         "boundary_conditions":{
             "acceleration_constraint": [
                 {
-                    "acceleration": 1.0,
                     "nset_id": 0,
-                    "dir": 1,
-                    "math_function_id": 0
+                    "dir": 0,
+                    "math_function_id": 0,
+                    "acceleration": 1.0,
                 }, 
                 {
                     "file": "acceleration_constraints_inputs.txt",
@@ -63,7 +63,7 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
             ],
             "velocity_constraints": [
                 {
-                    "nset_id": 0,
+                    "nset_id": 1,
                     "dir": 1,
                     "velocity": 0.0
                 }, 
@@ -73,7 +73,7 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
             ],
             "friction_constraints": [
                 {
-                    "nset_id": 1,
+                    "nset_id": 2,
                     "dir": 1,
                     "sign_n": -1,
                     "friction": 0.5
@@ -84,7 +84,7 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
             ],
             "absorbing_constraints": [
                 {
-                    "nset_id" : 2,
+                    "nset_id" : 3,
                     "dir" : 2,
                     "delta" : 1.5,
                     "h_min" : 3,
