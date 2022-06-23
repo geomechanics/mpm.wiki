@@ -50,7 +50,7 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
         },
         "particle_cells": "particles-cells.txt",
         "boundary_conditions":{
-            "acceleration_constraint": [
+            "acceleration_constraints": [
                 {
                     "nset_id": 0,
                     "dir": 0,
