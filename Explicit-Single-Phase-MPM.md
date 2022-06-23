@@ -58,7 +58,7 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
                     "velocity": 0.0
                 }, 
                 {
-                    "file": "velocity_constraints_inputs.txt",
+                    "file": "acceleration_constraints_inputs.txt",
                 }
             ],
             "velocity_constraints": [
