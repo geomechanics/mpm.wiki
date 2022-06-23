@@ -52,10 +52,10 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
         "boundary_conditions":{
             "acceleration_constraint": [
                 {
+                    "acceleration": 1.0,
                     "nset_id": 0,
                     "dir": 1,
-                    "math_function_id": 0,
-                    "velocity": 0.0
+                    "math_function_id": 0
                 }, 
                 {
                     "file": "acceleration_constraints_inputs.txt",
