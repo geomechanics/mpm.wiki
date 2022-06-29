@@ -188,6 +188,15 @@ For absorbing boundary constraints:
 * _Current absorbing boundary implementation is developed for only homogenous material._
 * _Current absorbing boundary implementation is developed for non-MPI simulations._
 
+For Euler angles:
+* `"nid"` corresponds to the nodal index.
+* `"angles"` is a set of angles (α|β|γ) of length `Tdim` which form a rotation matrix. Each Euler angle describes an orientation change between the original axes (x-y-z) and some tilted axes (X-Y-Z). Angles are in radians and the sign convention is positive for counterclockwise.
+    * α describes angle between x and N
+    * β describes angle between N and X
+    * γ describes angle between z and Z
+* _Nodal Euler angles can be input as a `.txt` file with each row corresponding to an individual constraint._
+* _Nodal Euler angles allow modification of other applied boundary conditions: the axis x-y-z which defines directions of applied boundary conditions may be modified to some tilted axes X-Y-Z._
+
 ### Cell Type
 
 The following cell types are currently supported. 
