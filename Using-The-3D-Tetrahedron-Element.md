@@ -5,7 +5,7 @@ For pre-processing, you may use the meshing software 'Gmsh' (Geuzaine & Remacle,
     * The program will output a .msh file. 
     * Note that this .msh file cannot be directly used as an input in MPM: it must be converted.
     * When converting, note that the Gmsh nodal numbering convention is to start at 1, while the MPM convention is to start at 0.
-* A sample Gmsh output conversion program, compatible with a hexahedral bounding box and the input file mentioned above, can be found [here](https://github.com/geomechanics/).
+* A sample Gmsh output conversion program, compatible with tetrahedral mesh within a hexahedral bounding box and the input file mentioned above, can be found [here](https://github.com/geomechanics/).
     * The conversion program will take a Gmsh output file and convert it to MPM input files.
     * Note that the .msh must be saved to a .csv before using the converter.
     * The following MPM input files will be created:
