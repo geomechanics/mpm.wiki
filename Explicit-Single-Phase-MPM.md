@@ -210,12 +210,14 @@ The following cell types are currently supported.
 |ED2Q9      | 2D Quadrilateral 9-noded element           |
 |ED2Q16G    | 2D GIMP Quadrilateral 4-noded element      |
 |ED2Q4P2B   | 2D Quadratic BSpline Quadrilateral element |
+|ED3T4      | 3D Tetrahedron 4-noded element             |
 |ED3H8      | 3D Hexahedron 8-noded element              |
 |ED3H20     | 3D Hexahedron 20-noded element             |
 |ED3H64     | 3D GIMP Hexahedron 64-noded element        |
 |ED3H8P2B   | 3D Quadratic BSpline Hexahedron element    |
 
-To run elements with higher-order basis function, please see [this page](https://github.com/geomechanics/mpm/wiki/Using-Higher-Order-Basis-Functions).
+* To run elements with higher-order basis function, please see [this page](https://github.com/geomechanics/mpm/wiki/Using-Higher-Order-Basis-Functions).
+* To run the 3D tetrahedron element, please see [this page](https://github.com/geomechanics/mpm/wiki/Using-the-3D-tetrahedron-element). 
 
 ## Particles
 
