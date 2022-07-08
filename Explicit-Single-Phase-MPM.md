@@ -217,7 +217,7 @@ The following cell types are currently supported.
 |ED3H8P2B   | 3D Quadratic BSpline Hexahedron element    |
 
 * To run elements with higher-order basis function, please see [this page](https://github.com/geomechanics/mpm/wiki/Using-Higher-Order-Basis-Functions).
-* To run the 3D tetrahedron element, please see [this page](https://github.com/geomechanics/mpm/wiki/Using-the-3D-tetrahedron-element). 
+* _Current 3D tetrahedron element implementation is developed for non-MPI simulations._
 
 ## Particles
 
