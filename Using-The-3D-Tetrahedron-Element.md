@@ -1,5 +1,5 @@
 ## Pre-Processing
-For pre-processing with tetrahedral mesh, you may use the meshing software 'Gmsh' (Geuzaine & Remacle, 2022):
+For pre-processing, you may use the meshing software 'Gmsh' (Geuzaine & Remacle, 2022):
 * The software can be found [here](https://gmsh.info/).
 * A sample Gmsh input file, which will create tetrahedral mesh within a hexahedral bounding box, can be found [here](https://github.com/geomechanics/).
     * The program will output a .msh file. 
