@@ -1,6 +1,6 @@
 ## Pre-Processing
 For pre-processing, you may use the meshing software 'Gmsh' (Geuzaine & Remacle, 2022):
-* The software can be found [here](https://gmsh.info/).
+* The Gmsh software can be found [here](https://gmsh.info/).
 * A sample Gmsh input file, which will create tetrahedral mesh within a hexahedral bounding box, can be found [here](https://github.com/geomechanics/).
     * The program will output a .msh file. 
     * Note that this .msh file cannot be directly used as an input in MPM: it must be converted.
