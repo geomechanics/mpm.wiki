@@ -18,7 +18,8 @@
 * [Using higher-order basis functions](Using-Higher-Order-Basis-Functions)
 * [Using the 3D tetrahedron element](Using-The-3D-Tetrahedron-Element)
 
-## Post Processing
+## Pre and Post Processing
+* [Gmsh pre-processing](Gmsh Pre-Processing)
 * [VTK files](VTK-Files)
 * [HDF5 files](HDF5-Files)
 
