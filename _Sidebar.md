@@ -16,7 +16,7 @@
 * [Semi-implicit Navier Stokes solver](Semi-implicit-Navier-Stokes-Solver)
 * [Two-phase MPM solver](Two-Phase-MPM-Solver)
 * [Using higher-order basis functions](Using-Higher-Order-Basis-Functions)
-* [Using the 3D tetrahedron element](Using-the-3D-tetrahedron-element)
+* [Using the 3D tetrahedron element](Using-The-3D-Tetrahedron-Element)
 
 ## Post Processing
 * [VTK files](VTK-Files)
