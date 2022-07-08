@@ -19,7 +19,6 @@
 * [Using the 3D tetrahedron element](Using-The-3D-Tetrahedron-Element)
 
 ## Pre and Post Processing
-* [Gmsh pre-processing](Gmsh pre-processing)
 * [VTK files](VTK-Files)
 * [HDF5 files](HDF5-Files)
 
