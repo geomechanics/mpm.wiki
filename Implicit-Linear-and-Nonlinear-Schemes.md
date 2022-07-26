@@ -67,6 +67,8 @@ The major difference between the implicit and the explicit schemes is located at
                 "preconditioner_type": "none",
                 "max_iter": 1000,
                 "tolerance": 1E-9,
+                "abs_tolerance": 1E-9,
+                "div_tolerance": 1E-9,
                 "verbosity": 0
             }]
         },
@@ -121,3 +123,19 @@ If the `"nonlinear"` setting above is set as `true`, then additional settings ca
 * `"residual_tolerance"` is the tolerance controlling the allowable magnitude of residual norm, i.e. `R=Ax-b`. The default value is 1.0e-10.
 * `"relative_residual_tolerance"` is the residual norm normalized with the residual norm at the first iteration. The default value is 1.0e-6.
 * `"verbosity"` is to control how much information is outputed in the console. The default value is 0.
+
+### Linear Solver
+
+The `"linear_solver"` option is used to control the type of assembler and linear solver needed to solve the momentum equation implicitly.
+
+* `"assembler_type"` should be `"EigenImplicit2D"` or `"EigenImplicit3D"` for 2D or 3D simulation.
+* `"solver_settings"` contains all necessary settings to solve the linear equation `Ax=b`.
+* `"dof"` is the name of degrees of freedom. `"displacement"` must be specified for the implicit MPM scheme.
+* `"solver_type"` is the name of the linear solver library used. Options available are `"DirectEigen"`, `"IterativeEigen"`, and `"KrylovPETSC"` (works with MPI parallel).
+* `"sub_solver_type"` is the name of the linear solver within the selected library.
+* `"preconditioner_type"` is the name of used preconditioner.
+* `"max_iter"` is the maximum number of iterations for the iterative linear solver.
+* `"tolerance"` is the relative residual tolerance.
+* `"abs_tolerance"` is the absolute tolerance.
+* `"div_tolerance"` is the divergence tolerance.
+* `"verbosity"` is to control how much information is output in the console. The default value is 0.
