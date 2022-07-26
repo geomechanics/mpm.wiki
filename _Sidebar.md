@@ -18,9 +18,9 @@
 * [Using higher-order basis functions](Using-Higher-Order-Basis-Functions)
 
 ## Pre and Post Processing
-* [VTK files](VTK-Files)
-* [HDF5 files](HDF5-Files)
-* [Gmsh](Gmsh)
+* [Gmsh (pre)](Gmsh)
+* [VTK files (post)](VTK-Files)
+* [HDF5 files (post)](HDF5-Files)
 
 ## Material Models
 * Infinitesimal strain
