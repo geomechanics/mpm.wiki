@@ -131,7 +131,14 @@ The `"linear_solver"` option is used to control the type of assembler and linear
 * `"assembler_type"` should be `"EigenImplicit2D"` or `"EigenImplicit3D"` for 2D or 3D simulation.
 * `"solver_settings"` contains all necessary settings to solve the linear equation `Ax=b`.
 * `"dof"` is the name of degrees of freedom. `"displacement"` must be specified for the implicit MPM scheme.
-* `"solver_type"` is the name of the linear solver library used. Options available are `"DirectEigen"`, `"IterativeEigen"`, and `"KrylovPETSC"` (works with MPI parallel).
+* `"solver_type"` is the name of the linear solver library used. Options available are:
+
+| Analysis      | Description     |
+|---------------|-----------------|
+| DirectEigen | Direct solver of Eigen Library |
+| IterativeEigen | Iterative solver of Eigen Library |
+| KrylovPETSC | Iterative solver of PETSc Library|
+
 * `"sub_solver_type"` is the name of the linear solver within the selected library.
 * `"preconditioner_type"` is the name of used preconditioner.
 * `"max_iter"` is the maximum number of iterations for the iterative linear solver.
