@@ -347,7 +347,7 @@ The `math_function` object defines how loads change over time.
 ```JSON
 {
 
-    "math_function": [
+    "math_functions": [
         {
             "id": 0,
             "type": "Linear",
