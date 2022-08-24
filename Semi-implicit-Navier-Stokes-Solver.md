@@ -37,14 +37,13 @@ For pressure constraints:
 * `"pressure"` is the magnitude of imposed pressure.
 * _Nodal pressure constraints can be input as a `.txt` file with each row corresponding to an individual constraint._
 
+## Particles
+
+The particle type should be set as `"particle_type": "P2DFLUID"` or `"P3DFLUID"`.
 
 ## Materials
 
 [Newtonian](https://github.com/geomechanics/mpm/wiki/Newtonian) and [Bingham](https://github.com/geomechanics/mpm/wiki/Bingham) materials should include the incompressible flag and set as true, i.e. `"incompressible": true`.
-
-## Particles
-
-The particle type should be set as `"particle_type": "P2DFLUID"` or `"P3DFLUID"`.
 
 ## Analysis
 
