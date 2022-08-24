@@ -142,19 +142,6 @@ The two-phase MPM `"analysis"` object are described as follow:
 		"velocity_update": false,
 		"pressure_smoothing": false,
 		"pore_pressure_smoothing": false,
-		"uuid": "semi_implicit_3D",
-		"dt": 0.0001,
-		"nsteps": 2001,
-		"nload_balance_steps": 250000,
-		"free_surface_detection": {
-			"type": "density",
-			"volume_tolerance": 0.25
-		},
-		"resume": {
-			"resume": false,
-			"uuid": "semi_implicit_3D",
-			"step": 1900
-		},
 		"linear_solver": {
 			"assembler_type": "EigenSemiImplicitTwoPhase3D",
 			"solver_settings": [
@@ -177,7 +164,14 @@ The two-phase MPM `"analysis"` object are described as follow:
 					"verbosity": 0
 				}
 			]
-		}
+		},
+		"free_surface_detection": {
+			"type": "density",
+			"volume_tolerance": 0.25
+		},
+		"uuid": "semi_implicit_3D",
+		"dt": 0.0001,
+		"nsteps": 2001
 	}
 
 }
