@@ -62,7 +62,7 @@ The major difference in the semi-implicit scheme is located at the `analysis` ob
             "assembler_type": "EigenSemiImplicitNavierStokes2D",
             "solver_settings": [
             {
-                "dof": "displacement",
+                "dof": "pressure",
                 "solver_type": "KrylovPETSC",
                 "sub_solver_type": "cg",
                 "preconditioner_type": "none",
