@@ -135,7 +135,6 @@ The two-phase MPM `"analysis"` object are described as follow:
 
 	"analysis": {
 		"type": "MPMSemiImplicitTwoPhase3D",
-		"stress_update": "USF",
 		"scheme_settings": {
 			"beta": 1
 		},
