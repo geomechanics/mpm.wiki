@@ -5,7 +5,38 @@ The semi-implicit scheme is purposely used to run the Navier-Stokes equation wit
 
 ## Boundary Conditions
 
-The kinematics BC should be enforced following the velocity constraints described in the [Explicit MPM scheme](https://github.com/geomechanics/mpm/wiki/Explicit-Single-Phase-MPM).
+The kinematics and traction BCs should be enforced following the velocity constraints and external loading conditions described in the [Explicit MPM scheme](https://github.com/geomechanics/mpm/wiki/Explicit-Single-Phase-MPM). Meanwhile, if nodal pressure BC is considered, an additional input object should be added following the convention below:
+
+```JSON
+{
+
+    "mesh":{
+        "mesh": "mesh.txt",
+        "entity_sets": "entity_sets.json",
+        "boundary_conditions":{
+            "pressure_constraints": [
+                {
+                    "nset_id": 1,
+                    "pressure": 0.0,
+                    "phase_id": 0
+                }, 
+                {
+                    "file": "pressure_constraints_inputs.txt",
+                    "phase_id": 0
+                }
+            ]
+        }
+    },
+
+}
+```
+For pressure constraints:
+* `"nset_id"` corresponds to defined nodal sets within the entity sets JSON file.
+* `"math_function_id"` corresponds to IDs for defined `"math_functions"`. 
+* `"phase_id"` corresponds to the phase ID, which should be set as 0 for the Navier-Stokes solver.
+* `"pressure"` is the magnitude of imposed pressure.
+* _Nodal pressure constraints can be input as a `.txt` file with each row corresponding to an individual constraint._
+
 
 ## Materials
 
