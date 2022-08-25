@@ -65,7 +65,7 @@ The `mesh` object is generally the same as the explanation given in the [explici
 }
 ```
 * `"node_type"` is either `"N2D2P"` or `"N3D2P"`.
-* `"velocity_constraints"` follow the convention described in the [explicit scheme](https://github.com/geomechanics/mpm/wiki/Explicit-Single-Phase-MPM) with direction `"dir"` should be set as `(0|1|2)` for the solid phase and `(3|4|5)` for the fluid phase in 3D. Meanwhile, in 2D, they should be set as `(0|1)` for the solid phase and `(2|3)` for the fluid phase.
+* `"velocity_constraints"` follow the convention described in the [explicit scheme](https://github.com/geomechanics/mpm/wiki/Explicit-Single-Phase-MPM) with direction `"dir"` should be set as `(0|1|2)` for the solid phase constraints and `(3|4|5)` for the fluid phase constraints in 3D. Meanwhile, in 2D, they should be set as `(0|1)` for the solid phase and `(2|3)` for the fluid phase.
 * `"pressure_constraints"` follow the convention described in the [Navier-Stokes scheme](https://github.com/geomechanics/mpm/wiki/Semi-implicit-Navier-Stokes-Solver) with `"phase_id"` to be set at 1.
 
 ## Particles
@@ -124,11 +124,11 @@ The `"materials"` object should include at least two materials that define both 
 The solid-phase material should include additional information, such as:
 * `"porosity"` which indicates the initial material averaged porosity.
 * `"k_x"`,`"k_y"`, and `"k_z"` which indicates the permeability in different axes.
-* `"intrinsic_permeability"` is a boolean that defines the unit of `"k_x"`,`"k_y"`, and `"k_z"`, which can be defined as intrinsic permeability (m^2) or soil-mechanics permeability (m/s).
+* `"intrinsic_permeability"` is a boolean that defines the unit of `"k_x"`,`"k_y"`, and `"k_z"`, which can be defined as intrinsic permeability (m^2) (true) or soil-mechanics permeability (m/s) (false).
 
 ## Analysis
 
-The two-phase MPM `"analysis"` object are described as follow:
+The two-phase MPM `"analysis"` object is described as follow:
 
 ```JSON
 {
@@ -186,6 +186,8 @@ Supported types:
 | MPMExplicitTwoPhase3D | explicit 3D Two-phase Single-layer MPM |
 | MPMSemiImplicitTwoPhase2D | semi-implicit 2D Two-phase Single-layer MPM |
 | MPMSemiImplicitTwoPhase3D | semi-implicit 3D Two-phase Single-layer MPM |
+
+If the semi-implicit scheme is picked
 
 ### Scheme settings
 
