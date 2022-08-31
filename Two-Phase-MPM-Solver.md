@@ -1,6 +1,6 @@
 ## Overall Structure
 
-The structure of the Two-phase MPM solver is similar to the other MPM schemes. The key differences of the input `.JSON` file are highlighted below.
+The structure of the Two-phase MPM solver is similar to the other MPM schemes. The key differences of the input `.JSON` file are highlighted below. The two-phase solver implemented in the current code version is the single-point two-phase formulation.
 
 
 ## Mesh
@@ -59,7 +59,21 @@ The `mesh` object is generally the same as the explanation given in the [explici
 					"pressure": 0.00
 				}
 			]
-		}
+		},
+		"particles_pore_pressures": {
+			"dir_h": 0,
+      			"dir_v": 1,
+      			"type": "water_table",
+      			"water_tables": [
+        		{
+          			"h0": 5.0,
+          			"position": 0.0
+        		},
+        		{
+          			"h0": 3.0,
+          			"position": 1.0
+        		}]
+    		}
 	}
 
 }
@@ -67,6 +81,30 @@ The `mesh` object is generally the same as the explanation given in the [explici
 * `"node_type"` is either `"N2D2P"` or `"N3D2P"`.
 * `"velocity_constraints"` follow the convention described in the [explicit scheme](https://github.com/geomechanics/mpm/wiki/Explicit-Single-Phase-MPM) with direction `"dir"` should be set as `(0|1|2)` for the solid phase constraints and `(3|4|5)` for the fluid phase constraints in 3D. Meanwhile, in 2D, they should be set as `(0|1)` for the solid phase and `(2|3)` for the fluid phase.
 * `"pressure_constraints"` follow the convention described in the [Navier-Stokes scheme](https://github.com/geomechanics/mpm/wiki/Semi-implicit-Navier-Stokes-Solver) with `"phase_id"` to be set at 1.
+
+### Particles Pore Pressures
+
+Optional particle pore pressure initializer can be input via a text file (in a similar format to [particle stresses](https://github.com/geomechanics/mpm/wiki/Explicit-Single-Phase-MPM#particles-stresses)). The first row of the text file provides the total number of material points. Each subsequent row provides the particle id and corresponding value of pressure.
+
+Alternatively, if the pore pressure in the entire simulation domain is isotropic, the `"isotropic"` option can be specified following this format:
+```JSON 
+{
+    
+        "particles_pore_pressures": {
+            "type": "isotropic",
+            "values": 10000000
+        }
+
+}
+```
+where the `"values"` are the pore pressure with positive magnitude indicating compression.
+
+One can also define a hydrostatic pressure evolving with depth by using the option `"water_table"`. Here, one needs to specify the following information to help the code to define the initial water table:
+* `"dir_v"` is the vertical direction (Gravity direction) of the water table.
+* `"dir_h"` is the horizontal direction of the water table.
+* `"water_tables"` is the list of reference points indicated by `"position"` in the horizontal axis defined in `"dir_h"`-direction and `"h0"` is the initial water height in the direction of `"dir_v"`. Here, the datum is always measured at the zero coordinate of the `"dir_v"`-axis.
+* _It is important to note that to use the_ `"water_table"` _option, one needs to define_ `"gravity"` _in the_ `"external_loading_conditions"`.
+
 
 ## Particles
 
