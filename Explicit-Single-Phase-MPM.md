@@ -82,6 +82,19 @@ The `mesh` object defines the mesh (node and cells) and boundary conditions. The
                     "file": "friction_constraints_inputs.txt",
                 }
             ],
+            "cohesion_constraints": [
+                {
+                    "nset_id": 2,
+                    "dir": 1,
+                    "sign_n": -1,
+                    "cohesion": 2000,
+                    "h_min" : 3,
+                    "position" : 1
+                },
+                {
+                    "file": "cohesion_constraints_inputs.txt",
+                }
+            ],
             "absorbing_constraints": [
                 {
                     "nset_id" : 3,
@@ -153,7 +166,7 @@ where the `"values"` are the stresses written in Voigt notation with the followi
 
 ### Boundary Conditions
 
-Optional boundary conditions include nodal friction constraints, velocity constraints, acceleration constraints, absorbing boundary constraints, and Euler angles, as well as particle velocity constraints. 
+Optional boundary conditions include nodal friction constraints, cohesion constraints, velocity constraints, acceleration constraints, absorbing boundary constraints, and Euler angles, as well as particle velocity constraints. 
 
 For acceleration constraints:
 * `"nset_id"` corresponds to defined nodal sets within the entity sets JSON file.
@@ -174,6 +187,17 @@ For friction constraints:
 * `"sign_n"` is the sign of the normal vector to the friction plane `(-1|+1)`.
 * `"friction"` is the frictional coefficient. 
 * _Nodal friction constraints can be input as a `.txt` file with each row corresponding to an individual constraint._
+
+For cohesion boundary constraints:
+
+* `"nset_id"` corresponds to defined nodal sets within the entity sets JSON file.
+* `"dir"` is the direction normal to resistance `(0|1|2)`.
+* `"sign_n"` is the sign of the normal vector to the cohesion plane `(-1|+1)`.
+* `"cohesion"` is the value of cohesion. 
+* `"h_min"` is the mean cell length.
+* `"nposition"` indicates where nodes are located relative to the model bounding box. Locations for nodes are input as an integer, and include: `1` (corner), `2` (edge), and `3` (face).
+* _Nodal cohesion constraints can be input as a `.txt` file with each row corresponding to an individual constraint._
+* _Current cohesion boundary implementation is developed for square mesh._
 
 For absorbing boundary constraints:
 
