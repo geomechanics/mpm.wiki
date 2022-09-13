@@ -188,7 +188,7 @@ For friction constraints:
 * `"friction"` is the frictional coefficient. 
 * _Nodal friction constraints can be input as a `.txt` file with each row corresponding to an individual constraint._
 
-For cohesion boundary constraints:
+For cohesion constraints:
 
 * `"nset_id"` corresponds to defined nodal sets within the entity sets JSON file.
 * `"dir"` is the direction normal to resistance `(0|1|2)`.
