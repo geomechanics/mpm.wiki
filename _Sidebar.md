@@ -7,8 +7,8 @@
 
 ## Getting Started
 * [Prerequisite packages](Build-and-prerequisite-packages)
-* [Compiling Geomechanics MPM in Linux](Compiling-code-in-Linux)
-* [Compiling Geomechanics MPM in ARM-based MacOS](Compiling-code-in-ARM-based-MacOS)
+* [Compiling MPM in Linux](Compiling-code-in-Linux)
+* [Compiling MPM in ARM-based MacOS](Compiling-code-in-ARM-based-MacOS)
 * [Advanced compilation with MPI](Advanced-compilation-with-MPI)
 
 ## Input File
