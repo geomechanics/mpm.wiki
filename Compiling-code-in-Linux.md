@@ -21,7 +21,7 @@ Note: check number of cores with `lscpu`
 
 ### Compile mpm or mpmtest
 
-* To compile either `mpm` or `mpmtest` alone, run `make mpm -jN` or `make mpmtest -jN` (where N is the number of cores).
+To compile either `mpm` or `mpmtest` alone, run `make mpm -jN` or `make mpmtest -jN` (where N is the number of cores).
 
 ### Compile without tests
 
