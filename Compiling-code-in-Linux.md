@@ -19,13 +19,9 @@ Alternatively, one can go to our [GitHub](https://github.com/geomechanics/mpm), 
 
 Note: check number of cores with `lscpu`
 
-### Compile mpm or mpmtest
+### Compile mpm or mpmtests
 
-To compile either `mpm` or `mpmtest` alone, run `make mpm -jN` or `make mpmtest -jN` (where N is the number of cores).
-
-### Compile without tests
-
-To compile without tests run: `mkdir build && cd build && cmake -DMPM_BUILD_TESTING=Off  -DCMAKE_CXX_COMPILER=g++ -DNO_KAHIP=True ..`
+To compile either `mpm`, `mpmtest_unit`, or `mpmtest_small` alone, run `make mpm -jN`, `make mpmtest_unit -jN`,  `make mpmtest_small -jN`  (where N is the number of cores).
 
 ## Advanced
 
