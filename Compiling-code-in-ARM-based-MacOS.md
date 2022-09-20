@@ -19,4 +19,4 @@ Alternatively, one can go to our [GitHub](https://github.com/geomechanics/mpm), 
 
 ### Compile mpm or mpmtests
 
-* To compile either `mpm`, `mpmtest_unit`, or `mpmtest_small` alone, run `make mpm -jN`, `make mpmtest_unit -jN`,  `make mpmtest_small -jN`  (where N is the number of cores).
+To compile either `mpm`, `mpmtest_unit`, or `mpmtest_small` alone, run `make mpm -jN`, `make mpmtest_unit -jN`,  `make mpmtest_small -jN`  (where N is the number of cores).
