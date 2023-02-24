@@ -404,7 +404,10 @@ The `analysis` object defines the type of analysis, time step, and total number 
     "analysis": {
         "type": "MPMExplicit2D",
         "mpm_scheme": "usf",
-        "velocity_update": true,
+        "velocity_update": "flip",
+        "velocity_update_settings": {
+	        "blending_ratio": 0.95
+        },
         "dt": 1.0e-5,
         "nsteps": 1001,
         "locate_particles": true,
@@ -424,7 +427,13 @@ The `analysis` object defines the type of analysis, time step, and total number 
 }
 ```
 
-* `"velocity_update"` flag is set `true` to use nodal velocity to update particle velocity. 
+* `"velocity_update"` denotes what scheme is assumed to update the particle velocity from nodal velocity/acceleration. Currently, 4 options are supported:
+1. `"flip"` fluid-implicit-particle (acceleration update)
+2. `"pic"` particle-in-cell (velocity update)
+3. `"tpic"` Taylor pic
+4. `"apic"` Affine pic
+5. `"asflip"` Affine separable flip
+* For the `"flip"` and `"asflip"` schemes, there is an option to include a blending ratio with `"pic"`. One can specify that in the input `.json` in  `"blending_ratio"` under the `"velocity_update_settings"`.
 * `"dt"` is the time step. 
 * `"nsteps"` is the total number of steps. 
 * `"locate_particles"` flag is set `false` to allow simulation to continue if material points leave the mesh domain. 
