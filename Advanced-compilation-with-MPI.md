@@ -20,14 +20,14 @@ tar -zxvf openmpi-4.1.5.tar.gz
 ```
 3. Build OpenMPI and install (Installed to `$HOME/opt/openmpi`).
 ```shell
-cd openmpi-4.1.2
-./configure --prefix=/usr/local/openmpi-4.1.2 CC=gcc CXX=g++ FC=gfortran
+cd openmpi-4.1.5
+./configure --prefix=/usr/local/openmpi-4.1.5 CC=gcc CXX=g++ FC=gfortran
 make all
 sudo make install
 ```
 4. Add the following lines to `~/.bashrc`.
 ```shell
-MPIROOT=/usr/local/openmpi-4.1.2
+MPIROOT=/usr/local/openmpi-4.1.5
 PATH=$MPIROOT/bin:$PATH
 LD_LIBRARY_PATH=$MPIROOT/lib:$LD_LIBRARY_PATH
 MANPATH=$MPIROOT/share/man:$MANPATH
