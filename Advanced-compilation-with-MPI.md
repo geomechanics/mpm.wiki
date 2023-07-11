@@ -50,7 +50,7 @@ git clone https://gitlab.com/petsc/petsc.git petsc
 2. Configure PETSc installation.
 ```shell
 cd petsc
-./configure --with-mpi-dir=/usr/local/openmpi-4.1.2 --with-debugging=0 COPTFLAGS='-O3 -march=native -mtune=native' CXXOPTFLAGS='-O3 -march=native -mtune=native' FOPTFLAGS='-O3 -march=native -mtune=native' --download-fblaslapack=1
+./configure --with-mpi-dir=/usr/local/openmpi-4.1.5 --with-debugging=0 COPTFLAGS='-O3 -march=native -mtune=native' CXXOPTFLAGS='-O3 -march=native -mtune=native' FOPTFLAGS='-O3 -march=native -mtune=native' --download-fblaslapack=1
 ```
 3. Build and check PETSc.
 ```shell
