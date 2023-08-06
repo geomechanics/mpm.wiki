@@ -382,7 +382,7 @@ The `math_function` object defines how loads change over time.
             "id": 1,
             "type": "Linear",
             "file": "math_function_input.csv"
-        },
+        }
     ]
 
 }
