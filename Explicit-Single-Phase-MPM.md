@@ -427,19 +427,6 @@ The `analysis` object defines the type of analysis, time step, and total number 
 }
 ```
 
-* `"velocity_update"` denotes what scheme is assumed to update the particle velocity from nodal velocity/acceleration. Currently, 4 options are supported:
-1. `"flip"` fluid-implicit-particle (acceleration update)
-2. `"pic"` particle-in-cell (velocity update)
-3. `"tpic"` Taylor pic
-4. `"apic"` Affine pic
-5. `"asflip"` Affine separable flip
-* For the `"flip"` and `"asflip"` schemes, there is an option to include a blending ratio with `"pic"`. One can specify that in the input `.json` in  `"blending_ratio"` under the `"velocity_update_settings"`.
-* `"dt"` is the time step. 
-* `"nsteps"` is the total number of steps. 
-* `"locate_particles"` flag is set `false` to allow simulation to continue if material points leave the mesh domain. 
-* `"nload_balance_steps"` is **optional** to redefine the dynamic load balancing; default is every 1000 steps. 
-* `"uuid"` is the analysis name. 
-
 ### Type
 
 Supported types:
@@ -459,6 +446,27 @@ Support schemes:
 | usl     | update stress last          |
 | musl    | modified update stress last |
 
+### Stress Rate
+
+Support stress rates:
+
+| Schemes | Description                                      |
+|---------|--------------------------------------------------|
+| jaumann | Jaumann rate of Cauchy stress tensor (objective) |
+| -       | Cauchy stress tensor rate (non-objective)        |
+
+### Velocity Update
+
+`"velocity_update"` denotes what scheme is assumed to update the particle velocity from nodal velocity/acceleration. Currently, 4 options are supported:
+1. `"flip"` fluid-implicit-particle (acceleration update)
+2. `"pic"` particle-in-cell (velocity update)
+3. `"tpic"` Taylor pic
+4. `"apic"` Affine pic
+5. `"asflip"` Affine separable flip
+
+
+> For the `"flip"` and `"asflip"` schemes, there is an option to include a blending ratio with `"pic"`. One can specify that in the input `.json` in  `"blending_ratio"` under the `"velocity_update_settings"`.
+
 ### Resume
 
 Resume is optional.
@@ -466,6 +474,14 @@ Resume is optional.
 ### Damping
 
 Damping is optional. Currently, only Cundall damping can be specified. 
+
+### Other Settings
+
+* `"dt"` is the time step. 
+* `"nsteps"` is the total number of steps. 
+* `"locate_particles"` flag is set `false` to allow simulation to continue if material points leave the mesh domain. 
+* `"nload_balance_steps"` is **optional** to redefine the dynamic load balancing; default is every 1000 steps. 
+* `"uuid"` is the analysis name. 
 
 ## Post Processing
 
