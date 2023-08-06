@@ -404,6 +404,7 @@ The `analysis` object defines the type of analysis, time step, and total number 
     "analysis": {
         "type": "MPMExplicit2D",
         "mpm_scheme": "usf",
+        "stress_rate": "jaumann",
         "velocity_update": "flip",
         "velocity_update_settings": {
 	        "blending_ratio": 0.95
