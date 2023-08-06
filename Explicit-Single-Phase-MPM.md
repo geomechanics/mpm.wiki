@@ -430,7 +430,7 @@ The `analysis` object defines the type of analysis, time step, and total number 
 
 ### Type
 
-`"type"` determined if a simulation is 2D or 3D:
+`"type"` determines if a simulation is 2D or 3D:
 
 | Analysis          | Description     |
 |-------------------|-----------------|
@@ -451,7 +451,7 @@ The `analysis` object defines the type of analysis, time step, and total number 
 
 `"stress_rate"` defines what stress rate is assumed for the incremental stress update. 2 options are supported:
 
-| Rate        | Description                                      |
+|Rate         | Description                                      |
 |-------------|--------------------------------------------------|
 | `"jaumann"` | Jaumann rate of Cauchy stress tensor (objective) |
 | -           | Cauchy stress tensor rate (non-objective)        |
