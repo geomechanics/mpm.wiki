@@ -430,35 +430,35 @@ The `analysis` object defines the type of analysis, time step, and total number 
 
 ### Type
 
-Supported types:
+`"type"` determined if a simulation is 2D or 3D:
 
-| Analysis      | Description     |
-|---------------|-----------------|
-| MPMExplicit2D | explicit 2D MPM |
-| MPMExplicit3D | explicit 3D MPM |
+| Analysis          | Description     |
+|-------------------|-----------------|
+| `"MPMExplicit2D"` | explicit 2D MPM |
+| `"MPMExplicit3D"` | explicit 3D MPM |
 
 ### Scheme
 
-Support schemes:
+`"mpm_scheme"` defines what stress update scheme is utilized. 3 options are supported:
 
-| Schemes | Description                 |
-|---------|-----------------------------|
-| usf     | update stress first         |
-| usl     | update stress last          |
-| musl    | modified update stress last |
+| Schemes  | Description                 |
+|----------|-----------------------------|
+| `"usf"`  | update stress first         |
+| `"usl"`  | update stress last          |
+| `"musl"` | modified update stress last |
 
 ### Stress Rate
 
-Support stress rates:
+`"stress_rate"` defines what stress rate is assumed for the incremental stress update. 2 options are supported:
 
-| Schemes | Description                                      |
-|---------|--------------------------------------------------|
-| jaumann | Jaumann rate of Cauchy stress tensor (objective) |
-| -       | Cauchy stress tensor rate (non-objective)        |
+| Rate        | Description                                      |
+|-------------|--------------------------------------------------|
+| `"jaumann"` | Jaumann rate of Cauchy stress tensor (objective) |
+| -           | Cauchy stress tensor rate (non-objective)        |
 
 ### Velocity Update
 
-`"velocity_update"` denotes what scheme is assumed to update the particle velocity from nodal velocity/acceleration. Currently, 4 options are supported:
+`"velocity_update"` defines what scheme is assumed to update the particle velocity from nodal velocity/acceleration. 5 options are supported:
 1. `"flip"` fluid-implicit-particle (acceleration update)
 2. `"pic"` particle-in-cell (velocity update)
 3. `"tpic"` Taylor pic
@@ -474,7 +474,9 @@ Resume is optional.
 
 ### Damping
 
-Damping is optional. Currently, only Cundall damping can be specified. 
+Damping is optional.
+
+> Only Cundall damping can be specified. 
 
 ### Other Settings
 
