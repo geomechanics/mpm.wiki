@@ -68,7 +68,6 @@ The major difference between the implicit and the explicit schemes is located at
                 "max_iter": 1000,
                 "tolerance": 1E-9,
                 "abs_tolerance": 1E-9,
-                "div_tolerance": 1E-9,
                 "verbosity": 0
             }]
         },
