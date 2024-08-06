@@ -454,7 +454,7 @@ The `analysis` object defines the type of analysis, time step, and total number 
 |Rate         | Description                                      |
 |-------------|--------------------------------------------------|
 | `"jaumann"` | Jaumann rate of Cauchy stress tensor (objective) |
-| -           | Cauchy stress tensor rate (non-objective)        |
+| `"none"`    | Cauchy stress tensor rate (non-objective)        |
 
 ### Velocity Update
 
