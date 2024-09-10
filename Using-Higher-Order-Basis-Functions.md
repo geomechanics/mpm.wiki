@@ -35,10 +35,10 @@ In the `"nonlocal_mesh_properties"` section the following settings are required:
 ```
 
 As an example, for the x-direction: 
-    * LowerBoundary corresponds to the x<sub>min</sub> set of nodes
-    * LowerIntermediate corresponds to the x<sub>min+1</sub> set of nodes
-    * UpperBoundary corresponds to the x<sub>max</sub> set of nodes
-    * UpperIntermediate corresponds to the x<sub>max+1</sub> set of nodes
+* LowerBoundary corresponds to the x<sub>min</sub> set of nodes
+* LowerIntermediate corresponds to the x<sub>min+1</sub> set of nodes
+* UpperBoundary corresponds to the x<sub>max</sub> set of nodes
+* UpperIntermediate corresponds to the x<sub>max+1</sub> set of nodes
 
 Reference:
 * Steffen, M., Kirby, R. M., & Berzins, M. (2008). Analysis and reduction of quadrature errors in the material point method (MPM). International journal for numerical methods in engineering, 76(6), 922-948.
