@@ -296,13 +296,23 @@ For particles from Gauss generator:
 
 ## Materials
 
-The `materials` object defines that material types are used in the analysis. Available materials include:
+The `materials` object defines the material types used in the analysis. Available materials include:
 * Linear Elastic
 * Mohr-Coulomb
 * Modified Cam Clay
 * Bonded NorSand
 
 Check out the links in the right-hand sidebar for further details. 
+
+### Stress Rate
+
+Our materials assume hypo-elastic formulation, and hence, the stress update is generally not objective. One is recommended to include `"stress_rate"` settings in their material parameters to specify which approach they would like to use. `"stress_rate"` defines what stress rate is assumed for the incremental stress update. We are using the objective algorithm proposed by Simo and Hughes (1998). 2 options are supported:
+
+|Rate         | Description                                      |
+|-------------|--------------------------------------------------|
+| `"jaumann"` | Jaumann rate of Cauchy stress tensor (objective) |
+| `"green_naghdi"` | Green-Naghdi rate of Cauchy stress tensor (objective) |
+| `"none"`    | Cauchy stress tensor rate (non-objective)        |
 
 ## Material Sets
 
@@ -404,7 +414,6 @@ The `analysis` object defines the type of analysis, time step, and total number 
     "analysis": {
         "type": "MPMExplicit2D",
         "mpm_scheme": "usf",
-        "stress_rate": "jaumann",
         "velocity_update": "flip",
         "velocity_update_settings": {
 	        "blending_ratio": 0.95
@@ -446,15 +455,6 @@ The `analysis` object defines the type of analysis, time step, and total number 
 | `"usf"`  | update stress first         |
 | `"usl"`  | update stress last          |
 | `"musl"` | modified update stress last |
-
-### Stress Rate
-
-`"stress_rate"` defines what stress rate is assumed for the incremental stress update. 2 options are supported:
-
-|Rate         | Description                                      |
-|-------------|--------------------------------------------------|
-| `"jaumann"` | Jaumann rate of Cauchy stress tensor (objective) |
-| `"none"`    | Cauchy stress tensor rate (non-objective)        |
 
 ### Velocity Update
 
