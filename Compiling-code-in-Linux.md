@@ -1,3 +1,5 @@
+Note: for the purposes of documentation, `~/workspace/<package>/` is used as an example directory where some \<package\> is installed (outside of the mpm folder).
+
 ## Download and Installation
 In order to obtain the source code, you will need to clone the repository using git. You can install git through the following command in Linux Ubuntu:
 ```Shell
@@ -35,4 +37,4 @@ This is an alternative to make.
 
 ### Compile with Partio viz support
 
-Please include `-DPARTIO_ROOT=/path/to/partio/` in the cmake command. A typical cmake command would look like `cmake -DCMAKE_BUILD_TYPE=Release -DPARTIO_ROOT=~/workspace/partio/ ..` where `~/workspace/partio/` is the folder where partio is installed (outside of the mpm folder).
+Please include `-DPARTIO_ROOT=/path/to/partio/` in the cmake command. A typical cmake command would look like `cmake -DCMAKE_BUILD_TYPE=Release -DPARTIO_ROOT=~/workspace/partio/ ..`
