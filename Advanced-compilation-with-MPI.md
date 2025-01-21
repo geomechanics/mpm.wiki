@@ -1,5 +1,7 @@
 ## Additional packages
 
+Note: for the purposes of documentation `~/workspace/<package>/` is used as an example directory where some <package> is installed (outside of the mpm folder).
+
 ### PETSc installation for parallel linear solver
 In order to compile PETSc and run it concurrently in our MPM code, the following step-by-step commands are suggested. _Note that, PETSc is only needed to run semi-implicit and fully implicit solvers. One can run the explicit solvers without installing PETSc._
 
