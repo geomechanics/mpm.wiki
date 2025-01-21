@@ -35,4 +35,4 @@ This is an alternative to make.
 
 ### Compile with Partio viz support
 
-Please include `-DPARTIO_ROOT=/path/to/partio/` in the cmake command. A typical cmake command would look like `cmake -DCMAKE_BUILD_TYPE=Release -DPARTIO_ROOT=~/workspace/partio/ ..`
+Please include `-DPARTIO_ROOT=/path/to/partio/` in the cmake command. A typical cmake command would look like `cmake -DCMAKE_BUILD_TYPE=Release -DPARTIO_ROOT=~/workspace/partio/ ..` where `~/workspace/partio/` is the folder where partio is installed (outside of the mpm folder).
