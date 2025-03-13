@@ -2,20 +2,24 @@ Note: for the purposes of documentation, `~/mpm/` is used as an example director
 
 ## Steps
 ### 1. Compile MPM
-See (https://github.com/geomechanics/mpm/wiki/Compiling-code-in-Linux), [in ARM-based MacOS](https://github.com/geomechanics/mpm/wiki/Compiling-code-in-ARM-based-MacOS), or [with MPI](https://github.com/geomechanics/mpm/wiki/Advanced-compilation-with-MPI).
+
+See [Compiling with Linux](https://github.com/geomechanics/mpm/wiki/Compiling-code-in-Linux), [in ARM-based MacOS](https://github.com/geomechanics/mpm/wiki/Compiling-code-in-ARM-based-MacOS), or [with MPI](https://github.com/geomechanics/mpm/wiki/Advanced-compilation-with-MPI).
 
 Notes:
 * Compiling with MPI is required for running MPI or hybrid (MPI + OpenMP), however serial or OpenMP can also run with an MPI compilation.
 * Delete the `CMakeCache.txt` in `~/mpm/build/` between compilations, when the settings are changed (e.g. changing to MPI, debug mode, or compiling with/without tests).
 
 ### 2. Navigate to the build directory
+
 To run MPM from the terminal, first navigate to the directory where MPM is compiled:
 ```Shell
 cd ~/mpm/build/
 ```
 
 ### 3. Run MPM
+
 To run some example model `mpm.json` from the terminal, with input files located in example folder `~/mpm-simulations/demo/`:
+
 a) Serial:
 ```Shell
 ./mpm -f ~/mpm-simulations/demo/ -p 1 -i mpm.json
