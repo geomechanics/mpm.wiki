@@ -18,4 +18,4 @@ For pre-processing, you may use the meshing software 'Gmsh' (Geuzaine & Remacle,
 
 ## Limitations
 * The 3D tetrahedron is currently not compatible with MPI.
-* Some boundary conditions may not be compatible with the 3D tetrahedron. For details, please see [this page](https://github.com/geomechanics/mpm/wiki/Explicit-Single-Phase-MPM/_edit).
+* Some boundary conditions may not be compatible with the 3D tetrahedron. For details, please see [this page](https://github.com/geomechanics/mpm/wiki/Explicit-Single-Phase-MPM#boundary-conditions).
