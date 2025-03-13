@@ -20,9 +20,9 @@
 * [Using higher-order basis functions](Using-Higher-Order-Basis-Functions)
 
 ## Pre and Post Processing
-* [Gmsh (pre)](Gmsh)
 * [VTK files (post)](VTK-Files)
 * [HDF5 files (post)](HDF5-Files)
+* [Advanced Pre-Processing for Tetrahedral Mesh using Gmsh (pre)](Advanced-Pre-Processing-for-Tetrahedral-Mesh-using-Gmsh)
 
 ## Material Models
 * Infinitesimal strain
