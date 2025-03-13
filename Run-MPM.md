@@ -20,19 +20,19 @@ cd ~/mpm/build/
 
 To run some example model `mpm.json` from the terminal, with input files located in example folder `~/mpm-simulations/demo/`:
 
-a) Serial:
+Serial:
 ```Shell
 ./mpm -f ~/mpm-simulations/demo/ -p 1 -i mpm.json
 ```
-b) Run with OpenMP (e.g., 8 threads):
+Run with OpenMP (e.g., 8 threads):
 ```Shell
 ./mpm -f ~/mpm-simulations/demo/ -p 8 -i mpm.json
 ```
-c) Run with MPI (e.g., rank 4):
+Run with MPI (e.g., rank 4):
 ```Shell
 mpirun -n 4 mpm -f ~/mpm-simulations/demo/ -i mpm.json
 ```
-d) Run with hybrid (e.g., rank 4, 2 threads per rank):
+Run with hybrid (e.g., rank 4, 2 threads per rank):
 ```Shell
 OMP_NUM_THREADS=2 mpirun -n 4 mpm -f ~/mpm-simulations/demo/ -i mpm.json
 ```
