@@ -35,7 +35,7 @@ Geomechanics MPM uses a `JSON` input file. The following file structure is used.
 
 ## Mesh
 
-The `mesh` object defines the mesh (node and cells) and boundary conditions. The following inputs are considered. 
+The `mesh` object defines the mesh (node and cells) and boundary conditions. The following inputs columns are required. 
 
 ```JSON
 {
