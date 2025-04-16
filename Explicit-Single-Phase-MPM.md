@@ -512,7 +512,7 @@ The `post_processing` object defines what output files are generated.
 
 ### VTK
 
-Available VTK files include `geometry`, `id`, `material`, `mass`, `volume`, `mass_density`, `displacements`, `velocities`, `normals`, `strains`, and `stresses`. Note that 'geometry' is not included by default. The material ID ('material') only outputs for the solid phase.
+Available VTK files include `geometry`, `id`, `material`, `mass`, `volume`, `mass_density`, `displacements`, `velocities`, `normals`, `strains`, and `stresses`. Note that `geometry` is not included by default. The material ID (`material`) only outputs for the solid phase.
 
 ### VTK State Variables
 
