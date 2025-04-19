@@ -512,8 +512,24 @@ The `post_processing` object defines what output files are generated.
 
 ### VTK
 
-Available VTK files include `geometry`, `id`, `material`, `mass`, `volume`, `mass_density`, `displacements`, `velocities`, `normals`, `strains`, and `stresses`. Note that `geometry` is not included by default. The material ID (`material`) only outputs for the solid phase.
+Available VTK files include:
+
+| VTK input         | Metadata output                  |
+|-------------------|----------------------------------|
+| `"geometry"`      | no metadata                      |
+| `"id"`            | scalar - material point ID       |
+| `"material"`      | scalar - solid phase material ID |
+| `"mass"`          | scalar                           |
+| `"volume"`        | scalar                           |
+| `"mass_density"`  | scalar                           |
+| `"displacements"` | vector                           |
+| `"velocities"`    | vector                           |
+| `"normals"`       | vector                           |
+| `"strains"`       | tensor                           |
+| `"stresses"`      | tensor                           |
+
+Note that the `geometry` output is not included by default.
 
 ### VTK State Variables
 
-Available state variables are material-dependent. 
+Available state variables are material-dependent. The phase ID should also be specified, but is set to 0 (solid phase) as default.
