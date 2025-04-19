@@ -533,4 +533,4 @@ Note that the `geometry` output is not included by default.
 
 ### VTK State Variables
 
-Available state variables are material-dependent. The phase ID should also be specified, but is set to 0 (solid phase) as default.
+Available state variables are material-dependent. The default `"phase_id"` is 0 (solid phase).
