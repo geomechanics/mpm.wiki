@@ -499,6 +499,7 @@ The `post_processing` object defines what output files are generated.
         "vtk": [ ],
         "vtk_statevars": [
             {
+                "phase_id": 0,
                 "statevars": [ ]
             }
         ]
