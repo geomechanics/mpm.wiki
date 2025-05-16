@@ -1,4 +1,4 @@
-Note: for the purposes of documentation, `~/workspace/<package>/` is used as an example directory where some \<package\> is installed (outside of the mpm folder).
+Note: for the purposes of documentation, `~/workspace/<package>/` is used as an example directory where some \<package\> is installed (outside of the mpm folder). It is recommended that, for the dependencies, GitHub repositories are cloned into the `~/workspace/` folder in order to be compatible with the compilation commands listed below.
 
 ## Additional packages
 
