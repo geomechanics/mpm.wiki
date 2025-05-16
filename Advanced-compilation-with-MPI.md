@@ -66,7 +66,7 @@ sudo apt install libboost-all-dev
 ### KaHIP installation for domain decomposition
 
 ```shell
-git clone https://github.com/kahip/kahip && cd kahip
+git clone https://github.com/kahip/kahip KaHIP && cd KaHIP
 sh ./compile_withcmake.sh
 ```
 
