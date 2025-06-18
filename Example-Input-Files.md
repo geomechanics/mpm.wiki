@@ -79,23 +79,6 @@ The `mesh.txt` file is a **required** input file which gives nodal coordinates f
 0.25 0.75 0.75
 ```
 
-## Particles Volumes (.txt)
-
-* `particles-volumes.txt` file is an **optional** input file which gives initial MP volumes. The default is to split the cell volume equally among MPs.
-* Each row represents a single MP. The first column contains MP ID; the second column contains MP volume.
-
-### Example `particles-volumes.txt`
-```plaintext
-0 0.125
-1 0.125
-2 0.125
-3 0.125
-4 0.125
-5 0.125
-6 0.125
-7 0.125
-```
-
 ## Particles Stresses (.txt)
 
 * `particles-stresses.txt` file is an **optional** input file which gives the initial MP stresses. The default is zeroed stresses.
@@ -113,6 +96,23 @@ The `mesh.txt` file is a **required** input file which gives nodal coordinates f
 -2452.5    -4905.0   -2452.5   0.0   0.0   0.0
 -7357.5   -14715.0   -7357.5   0.0   0.0   0.0
 -7357.5   -14715.0   -7357.5   0.0   0.0   0.0
+```
+
+## Particles Volumes (.txt)
+
+* `particles-volumes.txt` file is an **optional** input file which gives initial MP volumes. The default is to split the cell volume equally among MPs.
+* Each row represents a single MP. The first column contains MP ID; the second column contains MP volume.
+
+### Example `particles-volumes.txt`
+```plaintext
+0 0.125
+1 0.125
+2 0.125
+3 0.125
+4 0.125
+5 0.125
+6 0.125
+7 0.125
 ```
 
 ## Particles Cells (.txt)
