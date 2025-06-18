@@ -118,7 +118,7 @@ The `mesh.txt` file is a **required** input file which gives nodal coordinates f
 ## Particles Cells (.txt)
 
 * `particles-cells.txt` file is an **optional** input file which gives the initial cell location for each MP. If this file is not input, the program will attempt to calculate the initial cell locations, which can be computationally expensive.
-* Each row represents a single MP. The first column contains MP ID; the second column contains MP volume.
+* Each row represents a single MP. The first column contains MP ID; the second column contains cell ID.
 
 ### Example `particles-cells.txt`
 ```plaintext
