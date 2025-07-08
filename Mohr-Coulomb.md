@@ -17,7 +17,9 @@
             "residual_cohesion": 500,
             "peak_pdstrain": 0,
             "residual_pdstrain": 0.05,
-            "tension_cutoff": 1000
+            "tension_cutoff": 1000,
+            "packing_fraction": 0.6,
+            "packing_fraction_minimum": 0.4
         }
     ]
 
@@ -38,6 +40,8 @@
 * `"peak_pdstrain"` is the plastic deviatoric strain at the start of softening. 
 * `"residual_pdstrain"` is the plastic deviatoric strain at the end of softening.
 * `"tension_cutoff"` is the tension cutoff strength. 
+* `"packing_fraction"` or `"porosity"` is the granular assembly's initial packing fraction or void fraction (or porosity).
+* `"packing_fraction_minimum"` is the minimum packing fraction when the material can carry stress. Below this value, the material should not carry any stress. The default `"packing_fraction_minimum"` is 0.0, which reverts to standard Mohr-Coulomb.
 
 Flow potential and other model details are provided in [1].
 
