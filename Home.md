@@ -3,7 +3,7 @@
 Please use the links along the right side of the page to access all necessary information.
 
 
-> Geomechanics MPM is the codebase utilized by the [Soga Research Group](http://geomechanics.berkeley.edu/) at the University of California, Berkeley. This code represents a fork of [CB-Geo](https://github.com/cb-geo/mpm). 
+> Geomechanics MPM is the codebase utilized by the [Soga Research Group](http://geomechanics.berkeley.edu/) and [the Kamrin Group](http://kamringroup.berkeley.edu/) at the University of California, Berkeley, which is based on the [CB-Geo](https://github.com/cb-geo/mpm) framework.
 
 ## Recommended
 New users may find the following pages to be a useful starting point:
