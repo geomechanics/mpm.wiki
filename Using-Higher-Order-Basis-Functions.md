@@ -9,20 +9,27 @@ To run with quadratic BSpline elements, use: the cell type `ED2Q4P2B` (2D) or `E
           "cell_type": "ED3H8P2B",
           "nonlocal_mesh_properties": {
 			"type": "BSPLINE",
-			"node_types": [
+			"kernel_correction": true,                (optional, default true)
+			"kernel_correction_iteration": 2,         (optional, default 1)
+			"kernel_correction_tolerance": 1.e-10,    (optional, default 1.e-8 for 2D, and 0.0 for 3D)
+			"node_types": [                           (optional, only if kernel_correction is true (default))
 				{
 					"nset_id": 0,
 					"dir": 0,
 					"type": 1
 				},
                                {...}
-                         ]
-          }
+                        ]
+		}
 }
 ```
+
 In the `"nonlocal_mesh_properties"` section the following settings are required:
 * `"type"` should be "BSPLINE". 
-* `"node_types"` should be defined for each direction.
+* `"kernel_correction"` is default true. Using the weighted-least-square kernel correction method as highlighted by Nakamura et al. (2023).
+* `"kernel_correction_iteration"` can be specified to avoid negative basis functions after kernel correction.
+* `"kernel_correction_tolerance"` to specify when to apply kernel correction.
+* `"node_types"` should be defined for each direction if `"kernel_correction"` is not used.
     * `"dir"` {0, 1, 2} for {x, y, z}.
     * `"nset_id"` specified in the mesh entity sets file.
     * `"type"` according to the following convention:
@@ -42,6 +49,8 @@ As an example, for the x-direction:
 
 Reference:
 * Steffen, M., Kirby, R. M., & Berzins, M. (2008). Analysis and reduction of quadrature errors in the material point method (MPM). International journal for numerical methods in engineering, 76(6), 922-948.
+* Nakamura, K., Matsumura, S., & Mizutani, T. (2023). Taylor particle-in-cell transfer and kernel correction for material point method. Computer Methods in Applied Mechanics and Engineering, 403, 115720.
+* Chandra, B., Hashimoto, R., Kamrin, K., & Soga, K. (2024). Mixed material point method formulation, stabilization, and validation for a unified analysis of free-surface and seepage flow. Journal of Computational Physics, 519, 113457.
 
 ## Local Maximum Entropy (LME)
 To run the Local Maximum Entropy (LME) elements: `ED2T3L`, `ED2Q4L` (2D), and `ED3H8L` (3D), additional settings should be added to the main `.json` file.
