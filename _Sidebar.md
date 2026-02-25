@@ -28,7 +28,7 @@
 
 ## Material Models
 * Infinitesimal strain
-  * [Bingham Viscoplastic](Bingham Viscoplastic)
+  * [Bingham Viscoplastic](Bingham-Elastoviscoplastic)
   * [Linear Elastic](Linear-Elastic)
   * [Mohr-Coulomb](Mohr-Coulomb)
   * [Modified Cam-Clay](Modified-Cam-Clay)
