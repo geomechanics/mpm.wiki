@@ -1,5 +1,11 @@
+
 ## GIMP
-TBA
+To run with quadratic BSpline elements, use: the cell type `ED2Q16G` (2D) or `ED3H64G` (3D) and the mesh entity sets file.
+```
+"mesh": {
+          "entity_sets": "entity_sets.json",          
+          "cell_type": "ED3H64G"
+}
 
 ## Quadratic BSpline
 To run with quadratic BSpline elements, use: the cell type `ED2Q4P2B` (2D) or `ED3H8P2B` (3D), the mesh entity sets file, and additional settings in the `"nonlocal_mesh_properties"` section of the main `.json` file.
