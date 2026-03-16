@@ -1,4 +1,3 @@
-
 ## GIMP
 To run with quadratic BSpline elements, use: the cell type `ED2Q16G` (2D) or `ED3H64G` (3D) and the mesh entity sets file.
 ```
@@ -6,6 +5,7 @@ To run with quadratic BSpline elements, use: the cell type `ED2Q16G` (2D) or `ED
           "entity_sets": "entity_sets.json",          
           "cell_type": "ED3H64G"
 }
+```
 
 ## Quadratic BSpline
 To run with quadratic BSpline elements, use: the cell type `ED2Q4P2B` (2D) or `ED3H8P2B` (3D), the mesh entity sets file, and additional settings in the `"nonlocal_mesh_properties"` section of the main `.json` file.
@@ -58,6 +58,7 @@ Reference:
 * Nakamura, K., Matsumura, S., & Mizutani, T. (2023). Taylor particle-in-cell transfer and kernel correction for material point method. Computer Methods in Applied Mechanics and Engineering, 403, 115720.
 * Chandra, B., Hashimoto, R., Kamrin, K., & Soga, K. (2024). Mixed material point method formulation, stabilization, and validation for a unified analysis of free-surface and seepage flow. Journal of Computational Physics, 519, 113457.
 
+
 ## Local Maximum Entropy (LME)
 To run the Local Maximum Entropy (LME) elements: `ED2T3L`, `ED2Q4L` (2D), and `ED3H8L` (3D), additional settings should be added to the main `.json` file.
 ```
@@ -72,6 +73,7 @@ To run the Local Maximum Entropy (LME) elements: `ED2T3L`, `ED2Q4L` (2D), and `E
           }
 }
 ```
+
 In the `"nonlocal_mesh_properties"` section the following settings are required:
 * `"type"` should be "LME".
 * `"gamma"` is a non-dimensional thermalization parameter.
