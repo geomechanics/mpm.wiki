@@ -333,33 +333,63 @@ The `material_sets` object defines the relationship between `material_id` and `p
 
 ## External Loading Conditions
 
-The `external_loading_conditions` object specifies gravity, nodal forces, and particle forces. 
+The `external_loading_conditions` object specifies gravity, rotational body forces, nodal forces, and particle forces. 
 
 ```JSON 
 {
-
-    "external_loading_conditions": {
-        "gravity": [0.0, -9.81, 0.0],
-        "concentrated_nodal_forces": [
-            {
-                "nset_id": 0,
-                "math_function_id": 0,
-                "dir": 1,
-                "force": 100
-            }
-        ],
-        "particle_surface_traction": [
-            {
-                "pset_id": 1,
-                "math_function_id": 1,
-                "dir": 0,
-                "traction": 10
-            }
-        ]
-    }
-
+  "external_loading_conditions": {
+    "gravity": {
+      "gravity": [0.0, -9.81, 0.0],
+      "ramping_time": 1.0
+    },
+    "rotation_forces": {
+      "origin": [0.0, 0.175, 0.0],
+      "omega": 0.0,
+      "clockwise": false,
+      "ramping_time": 1.0
+    },
+    "particle_surface_traction": [
+      {
+        "pset_id": -1,
+        "math_function_id": 0,
+        "dir": 1,
+        "traction": 10.5
+      }
+    ],
+    "concentrated_nodal_forces": [
+      {
+        "nset_id": -1,
+        "math_function_id": 0,
+        "dir": 1,
+        "force": 10.5
+      }
+    ]
+  }
 }
 ```
+For gravity:
+* `"gravity"` is the global gravity vector, which can be an object if ramping.
+* `"ramping_time"` is the time it takes to linearly scale to full gravity force magnitude (optional).
+
+Note that if no ramping is required for gravity, simply define `"gravity"` as:
+
+```JSON
+"gravity": [0.0, -9.81, 0.0]
+```
+
+For rotational body forces:
+* `"origin"` specifies the (x,y,z) axis of rotation.
+* `"omega"` is the magnitude of the angular velocity.
+* `"clockwise"` specifies if omega is applied clockwise (true) or counter-clockwise (false).
+* `"ramping_time"` is the time it takes to reach full rotation, scaling linearly (optional).
+
+Note that `"ramping_time"` is unique for both gravity and rotation implementation, default is 0s (instantaneous).
+
+For particle surface tractions:
+* `"pset_id"` correspond to defined sets within the entity sets JSON file.
+* `"math_function_id"` corresponds to a specific math function defined below.
+* `"dir"` is the direction of the constraint `(0|1|2)`.
+* `"traction"` is the surface traction applied (consistent units).
 
 For concentrated nodal forces:
 * `"nset_id"` correspond to defined sets within the entity sets JSON file.
@@ -367,12 +397,6 @@ For concentrated nodal forces:
 * `"dir"` is the direction of the constraint `(0|1|2)`.
 * `"force"` is the concentrated nodal force applied (consistent units).
 * _Nodal forces can be input as a `.txt` file where each line is `nid`, `dir`, and `force`._
-
-For particle surface tractions:
-* `"pset_id"` correspond to defined sets within the entity sets JSON file.
-* `"math_function_id"` corresponds to a specific math function defined below.
-* `"dir"` is the direction of the constraint `(0|1|2)`.
-* `"traction"` is the surface traction applied (consistent units).
 
 ## Math Functions
 
